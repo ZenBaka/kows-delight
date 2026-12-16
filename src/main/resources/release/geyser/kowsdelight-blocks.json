@@ -1,0 +1,3324 @@
+{
+ "format_version": 1,
+ "blocks": {
+  "minecraft:note_block": {
+   "name": "kowsdelight_block",
+   "display_name": "KowsDelight block",
+   "only_override_states": true,
+   "included_in_creative_inventory": false,
+   "state_overrides": {
+    "instrument=basedrum,note=2,powered=true": {
+     "geometry": "minecraft:geometry.full_block",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_fd_organic_compost_stage0",
+       "render_method": "opaque"
+      },
+      "up": {
+       "texture": "kowsdelight_fd_organic_compost_stage0",
+       "render_method": "opaque"
+      },
+      "down": {
+       "texture": "kowsdelight_fd_organic_compost_stage0",
+       "render_method": "opaque"
+      },
+      "north": {
+       "texture": "kowsdelight_fd_organic_compost_stage0",
+       "render_method": "opaque"
+      },
+      "south": {
+       "texture": "kowsdelight_fd_organic_compost_stage0",
+       "render_method": "opaque"
+      },
+      "east": {
+       "texture": "kowsdelight_fd_organic_compost_stage0",
+       "render_method": "opaque"
+      },
+      "west": {
+       "texture": "kowsdelight_fd_organic_compost_stage0",
+       "render_method": "opaque"
+      }
+     }
+    },
+    "instrument=basedrum,note=3,powered=true": {
+     "geometry": "minecraft:geometry.full_block",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_fd_rich_soil",
+       "render_method": "opaque"
+      },
+      "up": {
+       "texture": "kowsdelight_fd_rich_soil",
+       "render_method": "opaque"
+      },
+      "down": {
+       "texture": "kowsdelight_fd_rich_soil",
+       "render_method": "opaque"
+      },
+      "north": {
+       "texture": "kowsdelight_fd_rich_soil",
+       "render_method": "opaque"
+      },
+      "south": {
+       "texture": "kowsdelight_fd_rich_soil",
+       "render_method": "opaque"
+      },
+      "east": {
+       "texture": "kowsdelight_fd_rich_soil",
+       "render_method": "opaque"
+      },
+      "west": {
+       "texture": "kowsdelight_fd_rich_soil",
+       "render_method": "opaque"
+      }
+     }
+    },
+    "instrument=basedrum,note=4,powered=true": {
+     "geometry": "minecraft:geometry.full_block",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_fd_straw_bale_side",
+       "render_method": "opaque"
+      },
+      "up": {
+       "texture": "kowsdelight_fd_straw_bale_end",
+       "render_method": "opaque"
+      },
+      "down": {
+       "texture": "kowsdelight_fd_straw_bale_end",
+       "render_method": "opaque"
+      },
+      "north": {
+       "texture": "kowsdelight_fd_straw_bale_side",
+       "render_method": "opaque"
+      },
+      "south": {
+       "texture": "kowsdelight_fd_straw_bale_side",
+       "render_method": "opaque"
+      },
+      "east": {
+       "texture": "kowsdelight_fd_straw_bale_side",
+       "render_method": "opaque"
+      },
+      "west": {
+       "texture": "kowsdelight_fd_straw_bale_side",
+       "render_method": "opaque"
+      }
+     }
+    },
+    "instrument=basedrum,note=5,powered=true": {
+     "geometry": "minecraft:geometry.full_block",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_fd_carrot_crate_side",
+       "render_method": "opaque"
+      },
+      "up": {
+       "texture": "kowsdelight_fd_carrot_crate_top",
+       "render_method": "opaque"
+      },
+      "down": {
+       "texture": "kowsdelight_fd_crate_bottom",
+       "render_method": "opaque"
+      },
+      "north": {
+       "texture": "kowsdelight_fd_carrot_crate_side",
+       "render_method": "opaque"
+      },
+      "south": {
+       "texture": "kowsdelight_fd_carrot_crate_side",
+       "render_method": "opaque"
+      },
+      "east": {
+       "texture": "kowsdelight_fd_carrot_crate_side",
+       "render_method": "opaque"
+      },
+      "west": {
+       "texture": "kowsdelight_fd_carrot_crate_side",
+       "render_method": "opaque"
+      }
+     }
+    },
+    "instrument=basedrum,note=6,powered=true": {
+     "geometry": "minecraft:geometry.full_block",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_fd_potato_crate_side",
+       "render_method": "opaque"
+      },
+      "up": {
+       "texture": "kowsdelight_fd_potato_crate_top",
+       "render_method": "opaque"
+      },
+      "down": {
+       "texture": "kowsdelight_fd_crate_bottom",
+       "render_method": "opaque"
+      },
+      "north": {
+       "texture": "kowsdelight_fd_potato_crate_side",
+       "render_method": "opaque"
+      },
+      "south": {
+       "texture": "kowsdelight_fd_potato_crate_side",
+       "render_method": "opaque"
+      },
+      "east": {
+       "texture": "kowsdelight_fd_potato_crate_side",
+       "render_method": "opaque"
+      },
+      "west": {
+       "texture": "kowsdelight_fd_potato_crate_side",
+       "render_method": "opaque"
+      }
+     }
+    },
+    "instrument=basedrum,note=7,powered=true": {
+     "geometry": "minecraft:geometry.full_block",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_fd_beetroot_crate_side",
+       "render_method": "opaque"
+      },
+      "up": {
+       "texture": "kowsdelight_fd_beetroot_crate_top",
+       "render_method": "opaque"
+      },
+      "down": {
+       "texture": "kowsdelight_fd_crate_bottom",
+       "render_method": "opaque"
+      },
+      "north": {
+       "texture": "kowsdelight_fd_beetroot_crate_side",
+       "render_method": "opaque"
+      },
+      "south": {
+       "texture": "kowsdelight_fd_beetroot_crate_side",
+       "render_method": "opaque"
+      },
+      "east": {
+       "texture": "kowsdelight_fd_beetroot_crate_side",
+       "render_method": "opaque"
+      },
+      "west": {
+       "texture": "kowsdelight_fd_beetroot_crate_side",
+       "render_method": "opaque"
+      }
+     }
+    },
+    "instrument=basedrum,note=8,powered=true": {
+     "geometry": "minecraft:geometry.full_block",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_fd_cabbage_crate_side",
+       "render_method": "opaque"
+      },
+      "up": {
+       "texture": "kowsdelight_fd_cabbage_crate_top",
+       "render_method": "opaque"
+      },
+      "down": {
+       "texture": "kowsdelight_fd_crate_bottom",
+       "render_method": "opaque"
+      },
+      "north": {
+       "texture": "kowsdelight_fd_cabbage_crate_side",
+       "render_method": "opaque"
+      },
+      "south": {
+       "texture": "kowsdelight_fd_cabbage_crate_side",
+       "render_method": "opaque"
+      },
+      "east": {
+       "texture": "kowsdelight_fd_cabbage_crate_side",
+       "render_method": "opaque"
+      },
+      "west": {
+       "texture": "kowsdelight_fd_cabbage_crate_side",
+       "render_method": "opaque"
+      }
+     }
+    },
+    "instrument=basedrum,note=9,powered=true": {
+     "geometry": "minecraft:geometry.full_block",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_fd_tomato_crate_side",
+       "render_method": "opaque"
+      },
+      "up": {
+       "texture": "kowsdelight_fd_tomato_crate_top",
+       "render_method": "opaque"
+      },
+      "down": {
+       "texture": "kowsdelight_fd_crate_bottom",
+       "render_method": "opaque"
+      },
+      "north": {
+       "texture": "kowsdelight_fd_tomato_crate_side",
+       "render_method": "opaque"
+      },
+      "south": {
+       "texture": "kowsdelight_fd_tomato_crate_side",
+       "render_method": "opaque"
+      },
+      "east": {
+       "texture": "kowsdelight_fd_tomato_crate_side",
+       "render_method": "opaque"
+      },
+      "west": {
+       "texture": "kowsdelight_fd_tomato_crate_side",
+       "render_method": "opaque"
+      }
+     }
+    },
+    "instrument=basedrum,note=10,powered=true": {
+     "geometry": "minecraft:geometry.full_block",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_fd_onion_crate_side",
+       "render_method": "opaque"
+      },
+      "up": {
+       "texture": "kowsdelight_fd_onion_crate_top",
+       "render_method": "opaque"
+      },
+      "down": {
+       "texture": "kowsdelight_fd_crate_bottom",
+       "render_method": "opaque"
+      },
+      "north": {
+       "texture": "kowsdelight_fd_onion_crate_side",
+       "render_method": "opaque"
+      },
+      "south": {
+       "texture": "kowsdelight_fd_onion_crate_side",
+       "render_method": "opaque"
+      },
+      "east": {
+       "texture": "kowsdelight_fd_onion_crate_side",
+       "render_method": "opaque"
+      },
+      "west": {
+       "texture": "kowsdelight_fd_onion_crate_side",
+       "render_method": "opaque"
+      }
+     }
+    },
+    "instrument=basedrum,note=11,powered=true": {
+     "geometry": "minecraft:geometry.full_block",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_fd_rice_bag_side_tied",
+       "render_method": "opaque"
+      },
+      "up": {
+       "texture": "kowsdelight_fd_rice_bag_top",
+       "render_method": "opaque"
+      },
+      "down": {
+       "texture": "kowsdelight_fd_rice_bag_bottom",
+       "render_method": "opaque"
+      },
+      "north": {
+       "texture": "kowsdelight_fd_rice_bag_side_tied",
+       "render_method": "opaque"
+      },
+      "south": {
+       "texture": "kowsdelight_fd_rice_bag_side_tied",
+       "render_method": "opaque"
+      },
+      "east": {
+       "texture": "kowsdelight_fd_rice_bag_side",
+       "render_method": "opaque"
+      },
+      "west": {
+       "texture": "kowsdelight_fd_rice_bag_side",
+       "render_method": "opaque"
+      }
+     }
+    },
+    "instrument=basedrum,note=12,powered=true": {
+     "geometry": "minecraft:geometry.full_block",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_fd_rice_bale_side",
+       "render_method": "opaque"
+      },
+      "up": {
+       "texture": "kowsdelight_fd_rice_bale_top",
+       "render_method": "opaque"
+      },
+      "down": {
+       "texture": "kowsdelight_fd_rice_bale_bottom",
+       "render_method": "opaque"
+      },
+      "north": {
+       "texture": "kowsdelight_fd_rice_bale_side",
+       "render_method": "opaque"
+      },
+      "south": {
+       "texture": "kowsdelight_fd_rice_bale_side",
+       "render_method": "opaque"
+      },
+      "east": {
+       "texture": "kowsdelight_fd_rice_bale_side",
+       "render_method": "opaque"
+      },
+      "west": {
+       "texture": "kowsdelight_fd_rice_bale_side",
+       "render_method": "opaque"
+      }
+     }
+    },
+    "instrument=basedrum,note=13,powered=true": {
+     "geometry": "minecraft:geometry.full_block",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_fd_tatami_mat_half",
+       "render_method": "opaque"
+      },
+      "up": {
+       "texture": "kowsdelight_fd_tatami_mat_half",
+       "render_method": "opaque"
+      },
+      "down": {
+       "texture": "kowsdelight_fd_tatami_mat_half",
+       "render_method": "opaque"
+      }
+     }
+    }
+   }
+  },
+  "minecraft:tripwire": {
+   "name": "kowsdelight_crop",
+   "display_name": "KowsDelight crop",
+   "only_override_states": true,
+   "included_in_creative_inventory": false,
+   "state_overrides": {
+    "attached=false,disarmed=true,east=false,north=false,powered=false,south=false,west=false": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_cabbage_0",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       4,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=true,east=false,north=false,powered=false,south=false,west=true": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_cabbage_1",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       6,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=true,east=false,north=false,powered=false,south=true,west=false": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_cabbage_2",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       9,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=true,east=false,north=false,powered=false,south=true,west=true": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_cabbage_3",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       12,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=true,east=false,north=false,powered=true,south=false,west=false": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_lettuce_0",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       3,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=true,east=false,north=false,powered=true,south=false,west=true": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_lettuce_1",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       5,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=true,east=false,north=false,powered=true,south=true,west=false": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_lettuce_2",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       7,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=true,east=false,north=false,powered=true,south=true,west=true": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_lettuce_3",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       9,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=true,east=false,north=true,powered=false,south=false,west=false": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_radish_0",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       3,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=true,east=false,north=true,powered=false,south=false,west=true": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_radish_1",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       5,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=true,east=false,north=true,powered=false,south=true,west=false": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_radish_2",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       7,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=true,east=false,north=true,powered=false,south=true,west=true": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_radish_3",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       8,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=true,east=false,north=true,powered=true,south=false,west=false": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_onion_0",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       3,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=true,east=false,north=true,powered=true,south=false,west=true": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_onion_1",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       6,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=true,east=false,north=true,powered=true,south=true,west=false": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_onion_2",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       9,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=true,east=false,north=true,powered=true,south=true,west=true": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_onion_3",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       11,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=true,east=true,north=false,powered=false,south=false,west=false": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_garlic_0",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       3,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=true,east=true,north=false,powered=false,south=false,west=true": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_garlic_1",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       5,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=true,east=true,north=false,powered=false,south=true,west=false": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_garlic_2",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       8,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=true,east=true,north=false,powered=false,south=true,west=true": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_garlic_3",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       10,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=true,east=true,north=false,powered=true,south=false,west=false": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_broccoli_0",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       3,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=true,east=true,north=false,powered=true,south=false,west=true": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_broccoli_1",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       5,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=true,east=true,north=false,powered=true,south=true,west=false": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_broccoli_2",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       8,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=true,east=true,north=false,powered=true,south=true,west=true": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_broccoli_3",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       10,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=true,east=true,north=true,powered=false,south=false,west=false": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_eggplant_0",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       3,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=true,east=true,north=true,powered=false,south=false,west=true": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_eggplant_1",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       6,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=true,east=true,north=true,powered=false,south=true,west=false": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_eggplant_2",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       9,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=true,east=true,north=true,powered=false,south=true,west=true": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_eggplant_3",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       11,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=true,east=true,north=true,powered=true,south=false,west=false": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_strawberry_0",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       3,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=true,east=true,north=true,powered=true,south=false,west=true": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_strawberry_1",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       4,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=true,east=true,north=true,powered=true,south=true,west=false": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_strawberry_2",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       6,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=true,east=true,north=true,powered=true,south=true,west=true": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_strawberry_3",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       7,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=true,east=false,north=false,powered=false,south=false,west=false": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_blueberry_0",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       3,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=true,east=false,north=false,powered=false,south=false,west=true": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_blueberry_1",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       6,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=true,east=false,north=false,powered=false,south=true,west=false": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_blueberry_2",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       10,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=true,east=false,north=false,powered=false,south=true,west=true": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_blueberry_3",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       10,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=true,east=false,north=false,powered=true,south=false,west=false": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_chili_pepper_0",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       3,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=true,east=false,north=false,powered=true,south=false,west=true": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_chili_pepper_1",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       6,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=true,east=false,north=false,powered=true,south=true,west=false": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_chili_pepper_2",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       12,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=true,east=false,north=false,powered=true,south=true,west=true": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_chili_pepper_3",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       12,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=true,east=false,north=true,powered=false,south=false,west=false": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_bell_pepper_0",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       3,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=true,east=false,north=true,powered=false,south=false,west=true": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_bell_pepper_1",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       6,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=true,east=false,north=true,powered=false,south=true,west=false": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_bell_pepper_2",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       12,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=true,east=false,north=true,powered=false,south=true,west=true": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_bell_pepper_3",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       12,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=true,east=false,north=true,powered=true,south=false,west=false": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_coffee_0",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       3,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=true,east=false,north=true,powered=true,south=false,west=true": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_coffee_1",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       6,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=true,east=false,north=true,powered=true,south=true,west=false": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_coffee_2",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       12,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=true,east=false,north=true,powered=true,south=true,west=true": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_coffee_3",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       12,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=true,east=true,north=false,powered=false,south=false,west=false": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_tea_0",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       3,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=true,east=true,north=false,powered=false,south=false,west=true": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_tea_1",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       6,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=true,east=true,north=false,powered=false,south=true,west=false": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_tea_2",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       10,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=true,east=true,north=false,powered=false,south=true,west=true": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_tea_3",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       11,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=true,east=true,north=false,powered=true,south=false,west=false": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_corn_0",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       3,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=true,east=true,north=false,powered=true,south=false,west=true": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_corn_1",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       9,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=true,east=true,north=false,powered=true,south=true,west=false": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_corn_2",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=true,east=true,north=false,powered=true,south=true,west=true": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_corn_3",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=true,east=true,north=true,powered=false,south=false,west=false": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_corn_top_0",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       14,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=true,east=true,north=true,powered=false,south=false,west=true": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_corn_top_1",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       15,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=true,east=true,north=true,powered=false,south=true,west=false": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_tomato_0",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       3,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=true,east=true,north=true,powered=false,south=true,west=true": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_tomato_1",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       9,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=true,east=true,north=true,powered=true,south=false,west=false": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_tomato_2",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=true,east=true,north=true,powered=true,south=false,west=true": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_tomato_3",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=true,east=true,north=true,powered=true,south=true,west=false": {
+     "geometry": "geometry.kowsdelight.rope_crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_tomato_top_0",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      },
+      "rope_side": {
+       "texture": "kowsdelight_fd_tomatoes_coiled_rope",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      },
+      "rope_top": {
+       "texture": "kowsdelight_fd_rope_top",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=true,east=true,north=true,powered=true,south=true,west=true": {
+     "geometry": "geometry.kowsdelight.rope_crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_tomato_top_1",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      },
+      "rope_side": {
+       "texture": "kowsdelight_fd_tomatoes_coiled_rope",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      },
+      "rope_top": {
+       "texture": "kowsdelight_fd_rope_top",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=false,east=false,north=false,powered=true,south=false,west=false": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_peas_0",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       3,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=false,east=false,north=false,powered=true,south=false,west=true": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_peas_1",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       9,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=false,east=false,north=false,powered=true,south=true,west=false": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_peas_2",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=false,east=false,north=false,powered=true,south=true,west=true": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_peas_3",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=false,east=false,north=true,powered=true,south=false,west=false": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_peas_top_0",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       12,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=false,east=false,north=true,powered=true,south=false,west=true": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_peas_top_1",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       12,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=false,east=false,north=true,powered=true,south=true,west=false": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_cucumber_0",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       3,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=false,east=false,north=true,powered=true,south=true,west=true": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_cucumber_1",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       9,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=false,east=true,north=false,powered=true,south=false,west=false": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_cucumber_2",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=false,east=true,north=false,powered=true,south=false,west=true": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_cucumber_3",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=false,east=true,north=false,powered=true,south=true,west=false": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_cucumber_top_0",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       12,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=false,east=true,north=false,powered=true,south=true,west=true": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_cucumber_top_1",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       12,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=false,east=true,north=true,powered=true,south=false,west=false": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_grapes_0",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       3,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=false,east=true,north=true,powered=true,south=false,west=true": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_grapes_1",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       9,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=false,east=true,north=true,powered=true,south=true,west=false": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_grapes_2",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=false,east=true,north=true,powered=true,south=true,west=true": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_grapes_3",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=false,east=false,north=false,powered=true,south=false,west=false": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_grapes_top_0",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       12,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=false,east=false,north=false,powered=true,south=false,west=true": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_grapes_top_1",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       12,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=false,east=false,north=true,powered=true,south=true,west=false": {
+     "geometry": "geometry.kowsdelight.crop_wet",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_rice_0",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       5,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=false,east=false,north=true,powered=true,south=true,west=true": {
+     "geometry": "geometry.kowsdelight.crop_wet",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_rice_1",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       9,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=false,east=true,north=false,powered=true,south=false,west=false": {
+     "geometry": "geometry.kowsdelight.crop_wet",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_rice_2",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       14,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=false,east=true,north=false,powered=true,south=false,west=true": {
+     "geometry": "geometry.kowsdelight.crop_wet",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_rice_3",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       15,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=false,east=true,north=false,powered=true,south=true,west=false": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_rice_top_0",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       14,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=false,east=true,north=false,powered=true,south=true,west=true": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_rice_top_1",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       15,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=false,east=false,north=false,powered=true,south=true,west=false": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_pineapple_0",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       3,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=false,east=false,north=false,powered=true,south=true,west=true": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_pineapple_1",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       5,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=false,east=false,north=true,powered=true,south=false,west=false": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_pineapple_2",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       11,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=false,east=false,north=true,powered=true,south=false,west=true": {
+     "geometry": "geometry.kowsdelight.crop",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_pineapple_3",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       15,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=false,east=true,north=true,powered=true,south=false,west=false": {
+     "geometry": "geometry.kowsdelight.rope",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_fd_rope",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -2,
+       0,
+       -2
+      ],
+      "size": [
+       4,
+       16,
+       4
+      ]
+     }
+    },
+    "attached=true,disarmed=false,east=true,north=true,powered=true,south=false,west=true": {
+     "geometry": "geometry.kowsdelight.cross",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_wild_cabbages_0",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=false,east=true,north=true,powered=true,south=true,west=false": {
+     "geometry": "geometry.kowsdelight.cross",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_wild_onions_0",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=false,east=true,north=true,powered=true,south=true,west=true": {
+     "geometry": "geometry.kowsdelight.cross",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_wild_tomatoes_0",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=false,east=false,north=false,powered=false,south=false,west=true": {
+     "geometry": "geometry.kowsdelight.cross",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_wild_carrots_0",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=false,east=false,north=false,powered=false,south=true,west=false": {
+     "geometry": "geometry.kowsdelight.cross",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_wild_potatoes_0",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=false,east=false,north=false,powered=false,south=true,west=true": {
+     "geometry": "geometry.kowsdelight.cross",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_wild_beetroots_0",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=false,east=false,north=true,powered=false,south=false,west=false": {
+     "geometry": "geometry.kowsdelight.cross",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_sandy_shrub_0",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=false,east=false,north=true,powered=false,south=false,west=true": {
+     "geometry": "geometry.kowsdelight.cross",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_brown_mushroom_colony_0",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=false,east=false,north=true,powered=false,south=true,west=false": {
+     "geometry": "geometry.kowsdelight.cross",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_brown_mushroom_colony_1",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=false,east=false,north=true,powered=false,south=true,west=true": {
+     "geometry": "geometry.kowsdelight.cross",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_brown_mushroom_colony_2",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=false,east=true,north=false,powered=false,south=false,west=false": {
+     "geometry": "geometry.kowsdelight.cross",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_brown_mushroom_colony_3",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=false,east=true,north=false,powered=false,south=false,west=true": {
+     "geometry": "geometry.kowsdelight.cross",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_red_mushroom_colony_0",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=false,east=true,north=false,powered=false,south=true,west=false": {
+     "geometry": "geometry.kowsdelight.cross",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_red_mushroom_colony_1",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=false,east=true,north=false,powered=false,south=true,west=true": {
+     "geometry": "geometry.kowsdelight.cross",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_red_mushroom_colony_2",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=false,east=true,north=true,powered=false,south=false,west=false": {
+     "geometry": "geometry.kowsdelight.cross",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_crop_red_mushroom_colony_3",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=false,east=true,north=true,powered=false,south=false,west=true": {
+     "geometry": "geometry.kowsdelight.state_canvas_rug",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_fd_canvas_rug",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      },
+      "fd_canvas_rug": {
+       "texture": "kowsdelight_fd_canvas_rug",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      },
+      "fd_canvas_rug_fraying": {
+       "texture": "kowsdelight_fd_canvas_rug_fraying",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       1,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=false,east=true,north=true,powered=false,south=true,west=false": {
+     "geometry": "geometry.kowsdelight.state_safety_net",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_fd_safety_net",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      },
+      "fd_safety_net": {
+       "texture": "kowsdelight_fd_safety_net",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       8,
+       -8
+      ],
+      "size": [
+       16,
+       1,
+       16
+      ]
+     }
+    },
+    "attached=false,disarmed=false,east=true,north=true,powered=false,south=true,west=true": {
+     "geometry": "geometry.kowsdelight.state_half_tatami_mat_z",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_fd_tatami_mat_side",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      },
+      "fd_tatami_mat_side": {
+       "texture": "kowsdelight_fd_tatami_mat_side",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      },
+      "fd_tatami": {
+       "texture": "kowsdelight_fd_tatami",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       2,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=false,east=false,north=false,powered=false,south=false,west=false": {
+     "geometry": "geometry.kowsdelight.state_half_tatami_mat_x",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_fd_tatami_mat_side",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      },
+      "fd_tatami_mat_side": {
+       "texture": "kowsdelight_fd_tatami_mat_side",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      },
+      "fd_tatami": {
+       "texture": "kowsdelight_fd_tatami",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       2,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=false,east=false,north=false,powered=false,south=false,west=true": {
+     "geometry": "geometry.kowsdelight.state_full_tatami_mat_head_z",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_fd_tatami",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      },
+      "fd_tatami": {
+       "texture": "kowsdelight_fd_tatami",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      },
+      "fd_tatami_mat_side": {
+       "texture": "kowsdelight_fd_tatami_mat_side",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      },
+      "fd_tatami_even": {
+       "texture": "kowsdelight_fd_tatami_even",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      },
+      "fd_tatami_odd": {
+       "texture": "kowsdelight_fd_tatami_odd",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       2,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=false,east=false,north=false,powered=false,south=true,west=false": {
+     "geometry": "geometry.kowsdelight.state_full_tatami_mat_foot_z",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_fd_tatami_mat_side",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      },
+      "fd_tatami_mat_side": {
+       "texture": "kowsdelight_fd_tatami_mat_side",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      },
+      "fd_tatami": {
+       "texture": "kowsdelight_fd_tatami",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      },
+      "fd_tatami_odd": {
+       "texture": "kowsdelight_fd_tatami_odd",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      },
+      "fd_tatami_even": {
+       "texture": "kowsdelight_fd_tatami_even",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       2,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=false,east=false,north=false,powered=false,south=true,west=true": {
+     "geometry": "geometry.kowsdelight.state_full_tatami_mat_head_x",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_fd_tatami",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      },
+      "fd_tatami": {
+       "texture": "kowsdelight_fd_tatami",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      },
+      "fd_tatami_mat_side": {
+       "texture": "kowsdelight_fd_tatami_mat_side",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      },
+      "fd_tatami_even": {
+       "texture": "kowsdelight_fd_tatami_even",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      },
+      "fd_tatami_odd": {
+       "texture": "kowsdelight_fd_tatami_odd",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       2,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=false,east=false,north=true,powered=false,south=false,west=false": {
+     "geometry": "geometry.kowsdelight.state_full_tatami_mat_foot_x",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_fd_tatami_mat_side",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      },
+      "fd_tatami_mat_side": {
+       "texture": "kowsdelight_fd_tatami_mat_side",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      },
+      "fd_tatami": {
+       "texture": "kowsdelight_fd_tatami",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      },
+      "fd_tatami_odd": {
+       "texture": "kowsdelight_fd_tatami_odd",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      },
+      "fd_tatami_even": {
+       "texture": "kowsdelight_fd_tatami_even",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       2,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=false,east=false,north=true,powered=false,south=false,west=true": {
+     "geometry": "geometry.kowsdelight.state_rope_fence_gate_open_z",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_fd_rope_fence_gate",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      },
+      "fd_rope_fence_gate": {
+       "texture": "kowsdelight_fd_rope_fence_gate",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      },
+      "fd_rope_fence_gate_open": {
+       "texture": "kowsdelight_fd_rope_fence_gate_open",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -2
+      ],
+      "size": [
+       16,
+       14,
+       4
+      ]
+     }
+    },
+    "attached=true,disarmed=false,east=true,north=true,powered=false,south=true,west=true": {
+     "geometry": "geometry.kowsdelight.state_rope_fence_gate_open_x",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_fd_rope_fence_gate",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      },
+      "fd_rope_fence_gate": {
+       "texture": "kowsdelight_fd_rope_fence_gate",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      },
+      "fd_rope_fence_gate_open": {
+       "texture": "kowsdelight_fd_rope_fence_gate_open",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -2,
+       0,
+       -8
+      ],
+      "size": [
+       4,
+       14,
+       16
+      ]
+     }
+    },
+    "attached=true,disarmed=false,east=false,north=true,powered=false,south=true,west=true": {
+     "geometry": "geometry.kowsdelight.state_passable",
+     "material_instances": {
+      "*": {
+       "texture": "kowsdelight_fd_rope",
+       "render_method": "alpha_test",
+       "face_dimming": false,
+       "ambient_occlusion": false
+      }
+     },
+     "selection_box": {
+      "origin": [
+       -8,
+       0,
+       -8
+      ],
+      "size": [
+       16,
+       16,
+       16
+      ]
+     }
+    }
+   }
+  }
+ }
+}

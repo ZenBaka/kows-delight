@@ -1,0 +1,22 @@
+# Kow's Delight: a Farmer's Delight port. Farmer's Delight is by vectorwing, MIT licensed.
+
+# Custom blocks and furniture (the Cooking Pot, Cutting Board and feasts are furniture, so the kitchen needs this too).
+furniture: true
+
+# Turn furniture this many degrees for Java players only, if a model ever faces the wrong way there.
+furniture-java-turn: 0
+
+kitchen:
+  enabled: true
+  # The chance a chunk seen for the first time grows a patch of wild crops (never at spawn or on claimed land).
+  wild-chance: 0.06
+
+# The public download only: Java players are sent the resource pack as they join (Bedrock players get theirs from Geyser).
+resource-pack:
+  send: true
+  # Without the pack the blocks, crops and food have no pictures.
+  required: true
+  prompt: "Kow's Delight needs this pack for its blocks, crops and food."
+  # Host the pack yourself (plugins/KowsDelight/packs/KowsDelight-Java.zip): its link, and its SHA-1. Empty: the one online.
+  url: ""
+  sha1: ""

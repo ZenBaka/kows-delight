@@ -22,7 +22,8 @@ so please bring problems here, not to them.
 
 ## Installing
 
-1. Put `KowsDelight-1.0.0-beta.1.jar` in `plugins` and start the server.
+1. Download `KowsDelight-1.0.0-beta.2.jar` from [Releases](https://github.com/ZenBaka/kows-delight/releases), put it in `plugins`
+   and start the server.
 2. In the console, run `kowsdelight setup`. It switches on two settings in `config/paper-global.yml`
    (`disable-noteblock-updates` and `disable-tripwire-updates`) and, if you have Geyser, custom content in its config.
 3. Restart the server (not `/reload`).
@@ -50,6 +51,28 @@ The plugin puts Geyser's files in place and sends Java players the resource pack
 | `/kowsdelight setup` | ops | Switch on the settings it needs |
 
 Ops means the `kowsdelight.admin` permission.
+
+## Building it yourself
+
+You need a JDK 21:
+
+```
+./gradlew build
+```
+
+The plugin lands in `build/libs`, with the Java resource pack beside it.
+
+| Folder | What's in it |
+|---|---|
+| `src/` | The Paper plugin |
+| `geyser-extension/` | The Geyser add-on that shows furniture to Bedrock players (it goes inside the plugin) |
+| `pack/` | What draws the packs and lists the items, crops and recipes, with Farmer's Delight's art in `pack/farmersdelight` |
+
+The built packs are in `src/main/resources/release`. After changing anything in `pack/`, build them again with
+[Bun](https://bun.sh): `cd pack && bun install && bun run build`.
+
+Players download the Java pack from this repository's release of the same version. If you share a changed version, host
+your own pack and set its link in `config.yml`.
 
 ## License
 

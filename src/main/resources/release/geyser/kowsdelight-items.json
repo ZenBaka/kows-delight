@@ -1,0 +1,5509 @@
+{
+ "format_version": 2,
+ "items": {
+  "minecraft:paper": [
+   {
+    "type": "definition",
+    "model": "kowsdelight:organic_compost",
+    "bedrock_identifier": "kowsdelight:organic_compost",
+    "display_name": "Organic Compost",
+    "bedrock_options": {
+     "icon": "kowsdelight_organic_compost",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:rich_soil",
+    "bedrock_identifier": "kowsdelight:rich_soil",
+    "display_name": "Rich Soil",
+    "bedrock_options": {
+     "icon": "kowsdelight_rich_soil",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:straw_bale",
+    "bedrock_identifier": "kowsdelight:straw_bale",
+    "display_name": "Straw Bale",
+    "bedrock_options": {
+     "icon": "kowsdelight_straw_bale",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:carrot_crate",
+    "bedrock_identifier": "kowsdelight:carrot_crate",
+    "display_name": "Carrot Crate",
+    "bedrock_options": {
+     "icon": "kowsdelight_carrot_crate",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:potato_crate",
+    "bedrock_identifier": "kowsdelight:potato_crate",
+    "display_name": "Potato Crate",
+    "bedrock_options": {
+     "icon": "kowsdelight_potato_crate",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:beetroot_crate",
+    "bedrock_identifier": "kowsdelight:beetroot_crate",
+    "display_name": "Beetroot Crate",
+    "bedrock_options": {
+     "icon": "kowsdelight_beetroot_crate",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:cabbage_crate",
+    "bedrock_identifier": "kowsdelight:cabbage_crate",
+    "display_name": "Cabbage Crate",
+    "bedrock_options": {
+     "icon": "kowsdelight_cabbage_crate",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:tomato_crate",
+    "bedrock_identifier": "kowsdelight:tomato_crate",
+    "display_name": "Tomato Crate",
+    "bedrock_options": {
+     "icon": "kowsdelight_tomato_crate",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:onion_crate",
+    "bedrock_identifier": "kowsdelight:onion_crate",
+    "display_name": "Onion Crate",
+    "bedrock_options": {
+     "icon": "kowsdelight_onion_crate",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:rice_bag",
+    "bedrock_identifier": "kowsdelight:rice_bag",
+    "display_name": "Rice Bag",
+    "bedrock_options": {
+     "icon": "kowsdelight_rice_bag",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:rice_bale",
+    "bedrock_identifier": "kowsdelight:rice_bale",
+    "display_name": "Rice Bale",
+    "bedrock_options": {
+     "icon": "kowsdelight_rice_bale",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:tatami",
+    "bedrock_identifier": "kowsdelight:tatami",
+    "display_name": "Tatami Block",
+    "bedrock_options": {
+     "icon": "kowsdelight_tatami",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:cooking_pot",
+    "bedrock_identifier": "kowsdelight:cooking_pot",
+    "display_name": "Cooking Pot",
+    "bedrock_options": {
+     "icon": "kowsdelight_cooking_pot",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:cutting_board",
+    "bedrock_identifier": "kowsdelight:cutting_board",
+    "display_name": "Cutting Board",
+    "bedrock_options": {
+     "icon": "kowsdelight_cutting_board",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:roast_chicken_block",
+    "bedrock_identifier": "kowsdelight:roast_chicken_block",
+    "display_name": "Roast Chicken",
+    "bedrock_options": {
+     "icon": "kowsdelight_roast_chicken_block",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:honey_glazed_ham_block",
+    "bedrock_identifier": "kowsdelight:honey_glazed_ham_block",
+    "display_name": "Honey Glazed Ham",
+    "bedrock_options": {
+     "icon": "kowsdelight_honey_glazed_ham_block",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:stuffed_pumpkin_block",
+    "bedrock_identifier": "kowsdelight:stuffed_pumpkin_block",
+    "display_name": "Stuffed Pumpkin",
+    "bedrock_options": {
+     "icon": "kowsdelight_stuffed_pumpkin_block",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:shepherds_pie_block",
+    "bedrock_identifier": "kowsdelight:shepherds_pie_block",
+    "display_name": "Shepherd's Pie",
+    "bedrock_options": {
+     "icon": "kowsdelight_shepherds_pie_block",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:pizza",
+    "bedrock_identifier": "kowsdelight:pizza",
+    "display_name": "Pizza",
+    "bedrock_options": {
+     "icon": "kowsdelight_pizza",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:kow_cheese_wheel",
+    "bedrock_identifier": "kowsdelight:kow_cheese_wheel",
+    "display_name": "Kow Cheese Wheel",
+    "bedrock_options": {
+     "icon": "kowsdelight_kow_cheese_wheel",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:stove",
+    "bedrock_identifier": "kowsdelight:stove",
+    "display_name": "Stove",
+    "bedrock_options": {
+     "icon": "kowsdelight_stove",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:stove_on",
+    "bedrock_identifier": "kowsdelight:stove_on",
+    "display_name": "Stove",
+    "bedrock_options": {
+     "icon": "kowsdelight_stove_on",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:skillet",
+    "bedrock_identifier": "kowsdelight:skillet",
+    "display_name": "Skillet",
+    "bedrock_options": {
+     "icon": "kowsdelight_skillet",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:oak_cabinet",
+    "bedrock_identifier": "kowsdelight:oak_cabinet",
+    "display_name": "Oak Cabinet",
+    "bedrock_options": {
+     "icon": "kowsdelight_oak_cabinet",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:oak_cabinet_open",
+    "bedrock_identifier": "kowsdelight:oak_cabinet_open",
+    "display_name": "Oak Cabinet",
+    "bedrock_options": {
+     "icon": "kowsdelight_oak_cabinet_open",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:spruce_cabinet",
+    "bedrock_identifier": "kowsdelight:spruce_cabinet",
+    "display_name": "Spruce Cabinet",
+    "bedrock_options": {
+     "icon": "kowsdelight_spruce_cabinet",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:spruce_cabinet_open",
+    "bedrock_identifier": "kowsdelight:spruce_cabinet_open",
+    "display_name": "Spruce Cabinet",
+    "bedrock_options": {
+     "icon": "kowsdelight_spruce_cabinet_open",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:birch_cabinet",
+    "bedrock_identifier": "kowsdelight:birch_cabinet",
+    "display_name": "Birch Cabinet",
+    "bedrock_options": {
+     "icon": "kowsdelight_birch_cabinet",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:birch_cabinet_open",
+    "bedrock_identifier": "kowsdelight:birch_cabinet_open",
+    "display_name": "Birch Cabinet",
+    "bedrock_options": {
+     "icon": "kowsdelight_birch_cabinet_open",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:jungle_cabinet",
+    "bedrock_identifier": "kowsdelight:jungle_cabinet",
+    "display_name": "Jungle Cabinet",
+    "bedrock_options": {
+     "icon": "kowsdelight_jungle_cabinet",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:jungle_cabinet_open",
+    "bedrock_identifier": "kowsdelight:jungle_cabinet_open",
+    "display_name": "Jungle Cabinet",
+    "bedrock_options": {
+     "icon": "kowsdelight_jungle_cabinet_open",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:acacia_cabinet",
+    "bedrock_identifier": "kowsdelight:acacia_cabinet",
+    "display_name": "Acacia Cabinet",
+    "bedrock_options": {
+     "icon": "kowsdelight_acacia_cabinet",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:acacia_cabinet_open",
+    "bedrock_identifier": "kowsdelight:acacia_cabinet_open",
+    "display_name": "Acacia Cabinet",
+    "bedrock_options": {
+     "icon": "kowsdelight_acacia_cabinet_open",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:dark_oak_cabinet",
+    "bedrock_identifier": "kowsdelight:dark_oak_cabinet",
+    "display_name": "Dark Oak Cabinet",
+    "bedrock_options": {
+     "icon": "kowsdelight_dark_oak_cabinet",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:dark_oak_cabinet_open",
+    "bedrock_identifier": "kowsdelight:dark_oak_cabinet_open",
+    "display_name": "Dark Oak Cabinet",
+    "bedrock_options": {
+     "icon": "kowsdelight_dark_oak_cabinet_open",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:mangrove_cabinet",
+    "bedrock_identifier": "kowsdelight:mangrove_cabinet",
+    "display_name": "Mangrove Cabinet",
+    "bedrock_options": {
+     "icon": "kowsdelight_mangrove_cabinet",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:mangrove_cabinet_open",
+    "bedrock_identifier": "kowsdelight:mangrove_cabinet_open",
+    "display_name": "Mangrove Cabinet",
+    "bedrock_options": {
+     "icon": "kowsdelight_mangrove_cabinet_open",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:cherry_cabinet",
+    "bedrock_identifier": "kowsdelight:cherry_cabinet",
+    "display_name": "Cherry Cabinet",
+    "bedrock_options": {
+     "icon": "kowsdelight_cherry_cabinet",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:cherry_cabinet_open",
+    "bedrock_identifier": "kowsdelight:cherry_cabinet_open",
+    "display_name": "Cherry Cabinet",
+    "bedrock_options": {
+     "icon": "kowsdelight_cherry_cabinet_open",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:bamboo_cabinet",
+    "bedrock_identifier": "kowsdelight:bamboo_cabinet",
+    "display_name": "Bamboo Cabinet",
+    "bedrock_options": {
+     "icon": "kowsdelight_bamboo_cabinet",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:bamboo_cabinet_open",
+    "bedrock_identifier": "kowsdelight:bamboo_cabinet_open",
+    "display_name": "Bamboo Cabinet",
+    "bedrock_options": {
+     "icon": "kowsdelight_bamboo_cabinet_open",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:crimson_cabinet",
+    "bedrock_identifier": "kowsdelight:crimson_cabinet",
+    "display_name": "Crimson Cabinet",
+    "bedrock_options": {
+     "icon": "kowsdelight_crimson_cabinet",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:crimson_cabinet_open",
+    "bedrock_identifier": "kowsdelight:crimson_cabinet_open",
+    "display_name": "Crimson Cabinet",
+    "bedrock_options": {
+     "icon": "kowsdelight_crimson_cabinet_open",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:warped_cabinet",
+    "bedrock_identifier": "kowsdelight:warped_cabinet",
+    "display_name": "Warped Cabinet",
+    "bedrock_options": {
+     "icon": "kowsdelight_warped_cabinet",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:warped_cabinet_open",
+    "bedrock_identifier": "kowsdelight:warped_cabinet_open",
+    "display_name": "Warped Cabinet",
+    "bedrock_options": {
+     "icon": "kowsdelight_warped_cabinet_open",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:wooden_basket",
+    "bedrock_identifier": "kowsdelight:wooden_basket",
+    "display_name": "Wooden Basket",
+    "bedrock_options": {
+     "icon": "kowsdelight_wooden_basket",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:wooden_basket_side",
+    "bedrock_identifier": "kowsdelight:wooden_basket_side",
+    "display_name": "Basket",
+    "bedrock_options": {
+     "icon": "kowsdelight_wooden_basket_side",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:wooden_basket_down",
+    "bedrock_identifier": "kowsdelight:wooden_basket_down",
+    "display_name": "Basket",
+    "bedrock_options": {
+     "icon": "kowsdelight_wooden_basket_down",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:bamboo_basket",
+    "bedrock_identifier": "kowsdelight:bamboo_basket",
+    "display_name": "Bamboo Basket",
+    "bedrock_options": {
+     "icon": "kowsdelight_bamboo_basket",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:bamboo_basket_side",
+    "bedrock_identifier": "kowsdelight:bamboo_basket_side",
+    "display_name": "Basket",
+    "bedrock_options": {
+     "icon": "kowsdelight_bamboo_basket_side",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:bamboo_basket_down",
+    "bedrock_identifier": "kowsdelight:bamboo_basket_down",
+    "display_name": "Basket",
+    "bedrock_options": {
+     "icon": "kowsdelight_bamboo_basket_down",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:gleaming_salad_block",
+    "bedrock_identifier": "kowsdelight:gleaming_salad_block",
+    "display_name": "Gleaming Salad",
+    "bedrock_options": {
+     "icon": "kowsdelight_gleaming_salad_block",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:rice_roll_medley_block",
+    "bedrock_identifier": "kowsdelight:rice_roll_medley_block",
+    "display_name": "Rice Roll Medley",
+    "bedrock_options": {
+     "icon": "kowsdelight_rice_roll_medley_block",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:apple_pie",
+    "bedrock_identifier": "kowsdelight:apple_pie",
+    "display_name": "Apple Pie",
+    "bedrock_options": {
+     "icon": "kowsdelight_apple_pie",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:sweet_berry_cheesecake",
+    "bedrock_identifier": "kowsdelight:sweet_berry_cheesecake",
+    "display_name": "Sweet Berry Cheesecake",
+    "bedrock_options": {
+     "icon": "kowsdelight_sweet_berry_cheesecake",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:chocolate_pie",
+    "bedrock_identifier": "kowsdelight:chocolate_pie",
+    "display_name": "Chocolate Pie",
+    "bedrock_options": {
+     "icon": "kowsdelight_chocolate_pie",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:rope_fence",
+    "bedrock_identifier": "kowsdelight:rope_fence",
+    "display_name": "Rope Fence",
+    "bedrock_options": {
+     "icon": "kowsdelight_rope_fence",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:rope_fence_1",
+    "bedrock_identifier": "kowsdelight:rope_fence_1",
+    "display_name": "Rope Fence",
+    "bedrock_options": {
+     "icon": "kowsdelight_rope_fence_1",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:rope_fence_2",
+    "bedrock_identifier": "kowsdelight:rope_fence_2",
+    "display_name": "Rope Fence",
+    "bedrock_options": {
+     "icon": "kowsdelight_rope_fence_2",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:rope_fence_3",
+    "bedrock_identifier": "kowsdelight:rope_fence_3",
+    "display_name": "Rope Fence",
+    "bedrock_options": {
+     "icon": "kowsdelight_rope_fence_3",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:rope_fence_4",
+    "bedrock_identifier": "kowsdelight:rope_fence_4",
+    "display_name": "Rope Fence",
+    "bedrock_options": {
+     "icon": "kowsdelight_rope_fence_4",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:rope_fence_5",
+    "bedrock_identifier": "kowsdelight:rope_fence_5",
+    "display_name": "Rope Fence",
+    "bedrock_options": {
+     "icon": "kowsdelight_rope_fence_5",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:rope_fence_6",
+    "bedrock_identifier": "kowsdelight:rope_fence_6",
+    "display_name": "Rope Fence",
+    "bedrock_options": {
+     "icon": "kowsdelight_rope_fence_6",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:rope_fence_7",
+    "bedrock_identifier": "kowsdelight:rope_fence_7",
+    "display_name": "Rope Fence",
+    "bedrock_options": {
+     "icon": "kowsdelight_rope_fence_7",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:rope_fence_8",
+    "bedrock_identifier": "kowsdelight:rope_fence_8",
+    "display_name": "Rope Fence",
+    "bedrock_options": {
+     "icon": "kowsdelight_rope_fence_8",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:rope_fence_9",
+    "bedrock_identifier": "kowsdelight:rope_fence_9",
+    "display_name": "Rope Fence",
+    "bedrock_options": {
+     "icon": "kowsdelight_rope_fence_9",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:rope_fence_10",
+    "bedrock_identifier": "kowsdelight:rope_fence_10",
+    "display_name": "Rope Fence",
+    "bedrock_options": {
+     "icon": "kowsdelight_rope_fence_10",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:rope_fence_11",
+    "bedrock_identifier": "kowsdelight:rope_fence_11",
+    "display_name": "Rope Fence",
+    "bedrock_options": {
+     "icon": "kowsdelight_rope_fence_11",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:rope_fence_12",
+    "bedrock_identifier": "kowsdelight:rope_fence_12",
+    "display_name": "Rope Fence",
+    "bedrock_options": {
+     "icon": "kowsdelight_rope_fence_12",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:rope_fence_13",
+    "bedrock_identifier": "kowsdelight:rope_fence_13",
+    "display_name": "Rope Fence",
+    "bedrock_options": {
+     "icon": "kowsdelight_rope_fence_13",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:rope_fence_14",
+    "bedrock_identifier": "kowsdelight:rope_fence_14",
+    "display_name": "Rope Fence",
+    "bedrock_options": {
+     "icon": "kowsdelight_rope_fence_14",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:rope_fence_15",
+    "bedrock_identifier": "kowsdelight:rope_fence_15",
+    "display_name": "Rope Fence",
+    "bedrock_options": {
+     "icon": "kowsdelight_rope_fence_15",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:rope_fence_gate",
+    "bedrock_identifier": "kowsdelight:rope_fence_gate",
+    "display_name": "Rope Fence Gate",
+    "bedrock_options": {
+     "icon": "kowsdelight_rope_fence_gate",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:canvas_sign",
+    "bedrock_identifier": "kowsdelight:canvas_sign",
+    "display_name": "Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_canvas_sign",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:canvas_sign_wall",
+    "bedrock_identifier": "kowsdelight:canvas_sign_wall",
+    "display_name": "Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_canvas_sign_wall",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:hanging_canvas_sign",
+    "bedrock_identifier": "kowsdelight:hanging_canvas_sign",
+    "display_name": "Hanging Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_hanging_canvas_sign",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:hanging_canvas_sign_wall",
+    "bedrock_identifier": "kowsdelight:hanging_canvas_sign_wall",
+    "display_name": "Hanging Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_hanging_canvas_sign_wall",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:white_canvas_sign",
+    "bedrock_identifier": "kowsdelight:white_canvas_sign",
+    "display_name": "White Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_white_canvas_sign",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:white_canvas_sign_wall",
+    "bedrock_identifier": "kowsdelight:white_canvas_sign_wall",
+    "display_name": "White Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_white_canvas_sign_wall",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:white_hanging_canvas_sign",
+    "bedrock_identifier": "kowsdelight:white_hanging_canvas_sign",
+    "display_name": "White Hanging Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_white_hanging_canvas_sign",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:white_hanging_canvas_sign_wall",
+    "bedrock_identifier": "kowsdelight:white_hanging_canvas_sign_wall",
+    "display_name": "White Hanging Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_white_hanging_canvas_sign_wall",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:orange_canvas_sign",
+    "bedrock_identifier": "kowsdelight:orange_canvas_sign",
+    "display_name": "Orange Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_orange_canvas_sign",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:orange_canvas_sign_wall",
+    "bedrock_identifier": "kowsdelight:orange_canvas_sign_wall",
+    "display_name": "Orange Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_orange_canvas_sign_wall",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:orange_hanging_canvas_sign",
+    "bedrock_identifier": "kowsdelight:orange_hanging_canvas_sign",
+    "display_name": "Orange Hanging Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_orange_hanging_canvas_sign",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:orange_hanging_canvas_sign_wall",
+    "bedrock_identifier": "kowsdelight:orange_hanging_canvas_sign_wall",
+    "display_name": "Orange Hanging Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_orange_hanging_canvas_sign_wall",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:magenta_canvas_sign",
+    "bedrock_identifier": "kowsdelight:magenta_canvas_sign",
+    "display_name": "Magenta Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_magenta_canvas_sign",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:magenta_canvas_sign_wall",
+    "bedrock_identifier": "kowsdelight:magenta_canvas_sign_wall",
+    "display_name": "Magenta Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_magenta_canvas_sign_wall",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:magenta_hanging_canvas_sign",
+    "bedrock_identifier": "kowsdelight:magenta_hanging_canvas_sign",
+    "display_name": "Magenta Hanging Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_magenta_hanging_canvas_sign",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:magenta_hanging_canvas_sign_wall",
+    "bedrock_identifier": "kowsdelight:magenta_hanging_canvas_sign_wall",
+    "display_name": "Magenta Hanging Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_magenta_hanging_canvas_sign_wall",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:light_blue_canvas_sign",
+    "bedrock_identifier": "kowsdelight:light_blue_canvas_sign",
+    "display_name": "Light Blue Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_light_blue_canvas_sign",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:light_blue_canvas_sign_wall",
+    "bedrock_identifier": "kowsdelight:light_blue_canvas_sign_wall",
+    "display_name": "Light Blue Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_light_blue_canvas_sign_wall",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:light_blue_hanging_canvas_sign",
+    "bedrock_identifier": "kowsdelight:light_blue_hanging_canvas_sign",
+    "display_name": "Light Blue Hanging Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_light_blue_hanging_canvas_sign",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:light_blue_hanging_canvas_sign_wall",
+    "bedrock_identifier": "kowsdelight:light_blue_hanging_canvas_sign_wall",
+    "display_name": "Light Blue Hanging Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_light_blue_hanging_canvas_sign_wall",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:yellow_canvas_sign",
+    "bedrock_identifier": "kowsdelight:yellow_canvas_sign",
+    "display_name": "Yellow Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_yellow_canvas_sign",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:yellow_canvas_sign_wall",
+    "bedrock_identifier": "kowsdelight:yellow_canvas_sign_wall",
+    "display_name": "Yellow Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_yellow_canvas_sign_wall",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:yellow_hanging_canvas_sign",
+    "bedrock_identifier": "kowsdelight:yellow_hanging_canvas_sign",
+    "display_name": "Yellow Hanging Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_yellow_hanging_canvas_sign",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:yellow_hanging_canvas_sign_wall",
+    "bedrock_identifier": "kowsdelight:yellow_hanging_canvas_sign_wall",
+    "display_name": "Yellow Hanging Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_yellow_hanging_canvas_sign_wall",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:lime_canvas_sign",
+    "bedrock_identifier": "kowsdelight:lime_canvas_sign",
+    "display_name": "Lime Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_lime_canvas_sign",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:lime_canvas_sign_wall",
+    "bedrock_identifier": "kowsdelight:lime_canvas_sign_wall",
+    "display_name": "Lime Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_lime_canvas_sign_wall",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:lime_hanging_canvas_sign",
+    "bedrock_identifier": "kowsdelight:lime_hanging_canvas_sign",
+    "display_name": "Lime Hanging Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_lime_hanging_canvas_sign",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:lime_hanging_canvas_sign_wall",
+    "bedrock_identifier": "kowsdelight:lime_hanging_canvas_sign_wall",
+    "display_name": "Lime Hanging Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_lime_hanging_canvas_sign_wall",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:pink_canvas_sign",
+    "bedrock_identifier": "kowsdelight:pink_canvas_sign",
+    "display_name": "Pink Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_pink_canvas_sign",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:pink_canvas_sign_wall",
+    "bedrock_identifier": "kowsdelight:pink_canvas_sign_wall",
+    "display_name": "Pink Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_pink_canvas_sign_wall",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:pink_hanging_canvas_sign",
+    "bedrock_identifier": "kowsdelight:pink_hanging_canvas_sign",
+    "display_name": "Pink Hanging Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_pink_hanging_canvas_sign",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:pink_hanging_canvas_sign_wall",
+    "bedrock_identifier": "kowsdelight:pink_hanging_canvas_sign_wall",
+    "display_name": "Pink Hanging Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_pink_hanging_canvas_sign_wall",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:gray_canvas_sign",
+    "bedrock_identifier": "kowsdelight:gray_canvas_sign",
+    "display_name": "Gray Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_gray_canvas_sign",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:gray_canvas_sign_wall",
+    "bedrock_identifier": "kowsdelight:gray_canvas_sign_wall",
+    "display_name": "Gray Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_gray_canvas_sign_wall",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:gray_hanging_canvas_sign",
+    "bedrock_identifier": "kowsdelight:gray_hanging_canvas_sign",
+    "display_name": "Gray Hanging Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_gray_hanging_canvas_sign",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:gray_hanging_canvas_sign_wall",
+    "bedrock_identifier": "kowsdelight:gray_hanging_canvas_sign_wall",
+    "display_name": "Gray Hanging Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_gray_hanging_canvas_sign_wall",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:light_gray_canvas_sign",
+    "bedrock_identifier": "kowsdelight:light_gray_canvas_sign",
+    "display_name": "Light Gray Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_light_gray_canvas_sign",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:light_gray_canvas_sign_wall",
+    "bedrock_identifier": "kowsdelight:light_gray_canvas_sign_wall",
+    "display_name": "Light Gray Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_light_gray_canvas_sign_wall",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:light_gray_hanging_canvas_sign",
+    "bedrock_identifier": "kowsdelight:light_gray_hanging_canvas_sign",
+    "display_name": "Light Gray Hanging Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_light_gray_hanging_canvas_sign",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:light_gray_hanging_canvas_sign_wall",
+    "bedrock_identifier": "kowsdelight:light_gray_hanging_canvas_sign_wall",
+    "display_name": "Light Gray Hanging Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_light_gray_hanging_canvas_sign_wall",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:cyan_canvas_sign",
+    "bedrock_identifier": "kowsdelight:cyan_canvas_sign",
+    "display_name": "Cyan Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_cyan_canvas_sign",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:cyan_canvas_sign_wall",
+    "bedrock_identifier": "kowsdelight:cyan_canvas_sign_wall",
+    "display_name": "Cyan Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_cyan_canvas_sign_wall",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:cyan_hanging_canvas_sign",
+    "bedrock_identifier": "kowsdelight:cyan_hanging_canvas_sign",
+    "display_name": "Cyan Hanging Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_cyan_hanging_canvas_sign",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:cyan_hanging_canvas_sign_wall",
+    "bedrock_identifier": "kowsdelight:cyan_hanging_canvas_sign_wall",
+    "display_name": "Cyan Hanging Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_cyan_hanging_canvas_sign_wall",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:purple_canvas_sign",
+    "bedrock_identifier": "kowsdelight:purple_canvas_sign",
+    "display_name": "Purple Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_purple_canvas_sign",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:purple_canvas_sign_wall",
+    "bedrock_identifier": "kowsdelight:purple_canvas_sign_wall",
+    "display_name": "Purple Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_purple_canvas_sign_wall",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:purple_hanging_canvas_sign",
+    "bedrock_identifier": "kowsdelight:purple_hanging_canvas_sign",
+    "display_name": "Purple Hanging Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_purple_hanging_canvas_sign",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:purple_hanging_canvas_sign_wall",
+    "bedrock_identifier": "kowsdelight:purple_hanging_canvas_sign_wall",
+    "display_name": "Purple Hanging Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_purple_hanging_canvas_sign_wall",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:blue_canvas_sign",
+    "bedrock_identifier": "kowsdelight:blue_canvas_sign",
+    "display_name": "Blue Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_blue_canvas_sign",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:blue_canvas_sign_wall",
+    "bedrock_identifier": "kowsdelight:blue_canvas_sign_wall",
+    "display_name": "Blue Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_blue_canvas_sign_wall",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:blue_hanging_canvas_sign",
+    "bedrock_identifier": "kowsdelight:blue_hanging_canvas_sign",
+    "display_name": "Blue Hanging Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_blue_hanging_canvas_sign",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:blue_hanging_canvas_sign_wall",
+    "bedrock_identifier": "kowsdelight:blue_hanging_canvas_sign_wall",
+    "display_name": "Blue Hanging Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_blue_hanging_canvas_sign_wall",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:brown_canvas_sign",
+    "bedrock_identifier": "kowsdelight:brown_canvas_sign",
+    "display_name": "Brown Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_brown_canvas_sign",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:brown_canvas_sign_wall",
+    "bedrock_identifier": "kowsdelight:brown_canvas_sign_wall",
+    "display_name": "Brown Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_brown_canvas_sign_wall",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:brown_hanging_canvas_sign",
+    "bedrock_identifier": "kowsdelight:brown_hanging_canvas_sign",
+    "display_name": "Brown Hanging Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_brown_hanging_canvas_sign",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:brown_hanging_canvas_sign_wall",
+    "bedrock_identifier": "kowsdelight:brown_hanging_canvas_sign_wall",
+    "display_name": "Brown Hanging Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_brown_hanging_canvas_sign_wall",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:green_canvas_sign",
+    "bedrock_identifier": "kowsdelight:green_canvas_sign",
+    "display_name": "Green Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_green_canvas_sign",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:green_canvas_sign_wall",
+    "bedrock_identifier": "kowsdelight:green_canvas_sign_wall",
+    "display_name": "Green Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_green_canvas_sign_wall",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:green_hanging_canvas_sign",
+    "bedrock_identifier": "kowsdelight:green_hanging_canvas_sign",
+    "display_name": "Green Hanging Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_green_hanging_canvas_sign",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:green_hanging_canvas_sign_wall",
+    "bedrock_identifier": "kowsdelight:green_hanging_canvas_sign_wall",
+    "display_name": "Green Hanging Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_green_hanging_canvas_sign_wall",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:red_canvas_sign",
+    "bedrock_identifier": "kowsdelight:red_canvas_sign",
+    "display_name": "Red Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_red_canvas_sign",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:red_canvas_sign_wall",
+    "bedrock_identifier": "kowsdelight:red_canvas_sign_wall",
+    "display_name": "Red Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_red_canvas_sign_wall",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:red_hanging_canvas_sign",
+    "bedrock_identifier": "kowsdelight:red_hanging_canvas_sign",
+    "display_name": "Red Hanging Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_red_hanging_canvas_sign",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:red_hanging_canvas_sign_wall",
+    "bedrock_identifier": "kowsdelight:red_hanging_canvas_sign_wall",
+    "display_name": "Red Hanging Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_red_hanging_canvas_sign_wall",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:black_canvas_sign",
+    "bedrock_identifier": "kowsdelight:black_canvas_sign",
+    "display_name": "Black Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_black_canvas_sign",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:black_canvas_sign_wall",
+    "bedrock_identifier": "kowsdelight:black_canvas_sign_wall",
+    "display_name": "Black Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_black_canvas_sign_wall",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:black_hanging_canvas_sign",
+    "bedrock_identifier": "kowsdelight:black_hanging_canvas_sign",
+    "display_name": "Black Hanging Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_black_hanging_canvas_sign",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:black_hanging_canvas_sign_wall",
+    "bedrock_identifier": "kowsdelight:black_hanging_canvas_sign_wall",
+    "display_name": "Black Hanging Canvas Sign",
+    "bedrock_options": {
+     "icon": "kowsdelight_black_hanging_canvas_sign_wall",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:roast_chicken_block_stage1",
+    "bedrock_identifier": "kowsdelight:roast_chicken_block_stage1",
+    "display_name": "Feast",
+    "bedrock_options": {
+     "icon": "kowsdelight_roast_chicken_block_stage1",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:roast_chicken_block_stage2",
+    "bedrock_identifier": "kowsdelight:roast_chicken_block_stage2",
+    "display_name": "Feast",
+    "bedrock_options": {
+     "icon": "kowsdelight_roast_chicken_block_stage2",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:roast_chicken_block_stage3",
+    "bedrock_identifier": "kowsdelight:roast_chicken_block_stage3",
+    "display_name": "Feast",
+    "bedrock_options": {
+     "icon": "kowsdelight_roast_chicken_block_stage3",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:roast_chicken_block_leftovers",
+    "bedrock_identifier": "kowsdelight:roast_chicken_block_leftovers",
+    "display_name": "Feast",
+    "bedrock_options": {
+     "icon": "kowsdelight_roast_chicken_block_leftovers",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:honey_glazed_ham_block_stage1",
+    "bedrock_identifier": "kowsdelight:honey_glazed_ham_block_stage1",
+    "display_name": "Feast",
+    "bedrock_options": {
+     "icon": "kowsdelight_honey_glazed_ham_block_stage1",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:honey_glazed_ham_block_stage2",
+    "bedrock_identifier": "kowsdelight:honey_glazed_ham_block_stage2",
+    "display_name": "Feast",
+    "bedrock_options": {
+     "icon": "kowsdelight_honey_glazed_ham_block_stage2",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:honey_glazed_ham_block_stage3",
+    "bedrock_identifier": "kowsdelight:honey_glazed_ham_block_stage3",
+    "display_name": "Feast",
+    "bedrock_options": {
+     "icon": "kowsdelight_honey_glazed_ham_block_stage3",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:honey_glazed_ham_block_leftovers",
+    "bedrock_identifier": "kowsdelight:honey_glazed_ham_block_leftovers",
+    "display_name": "Feast",
+    "bedrock_options": {
+     "icon": "kowsdelight_honey_glazed_ham_block_leftovers",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:shepherds_pie_block_stage1",
+    "bedrock_identifier": "kowsdelight:shepherds_pie_block_stage1",
+    "display_name": "Feast",
+    "bedrock_options": {
+     "icon": "kowsdelight_shepherds_pie_block_stage1",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:shepherds_pie_block_stage2",
+    "bedrock_identifier": "kowsdelight:shepherds_pie_block_stage2",
+    "display_name": "Feast",
+    "bedrock_options": {
+     "icon": "kowsdelight_shepherds_pie_block_stage2",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:shepherds_pie_block_stage3",
+    "bedrock_identifier": "kowsdelight:shepherds_pie_block_stage3",
+    "display_name": "Feast",
+    "bedrock_options": {
+     "icon": "kowsdelight_shepherds_pie_block_stage3",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:shepherds_pie_block_leftovers",
+    "bedrock_identifier": "kowsdelight:shepherds_pie_block_leftovers",
+    "display_name": "Feast",
+    "bedrock_options": {
+     "icon": "kowsdelight_shepherds_pie_block_leftovers",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:stuffed_pumpkin_block_stage1",
+    "bedrock_identifier": "kowsdelight:stuffed_pumpkin_block_stage1",
+    "display_name": "Feast",
+    "bedrock_options": {
+     "icon": "kowsdelight_stuffed_pumpkin_block_stage1",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:stuffed_pumpkin_block_stage2",
+    "bedrock_identifier": "kowsdelight:stuffed_pumpkin_block_stage2",
+    "display_name": "Feast",
+    "bedrock_options": {
+     "icon": "kowsdelight_stuffed_pumpkin_block_stage2",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:stuffed_pumpkin_block_stage3",
+    "bedrock_identifier": "kowsdelight:stuffed_pumpkin_block_stage3",
+    "display_name": "Feast",
+    "bedrock_options": {
+     "icon": "kowsdelight_stuffed_pumpkin_block_stage3",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:gleaming_salad_block_stage1",
+    "bedrock_identifier": "kowsdelight:gleaming_salad_block_stage1",
+    "display_name": "Feast",
+    "bedrock_options": {
+     "icon": "kowsdelight_gleaming_salad_block_stage1",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:gleaming_salad_block_stage2",
+    "bedrock_identifier": "kowsdelight:gleaming_salad_block_stage2",
+    "display_name": "Feast",
+    "bedrock_options": {
+     "icon": "kowsdelight_gleaming_salad_block_stage2",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:gleaming_salad_block_stage3",
+    "bedrock_identifier": "kowsdelight:gleaming_salad_block_stage3",
+    "display_name": "Feast",
+    "bedrock_options": {
+     "icon": "kowsdelight_gleaming_salad_block_stage3",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:gleaming_salad_block_leftovers",
+    "bedrock_identifier": "kowsdelight:gleaming_salad_block_leftovers",
+    "display_name": "Feast",
+    "bedrock_options": {
+     "icon": "kowsdelight_gleaming_salad_block_leftovers",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:rice_roll_medley_block_stage1",
+    "bedrock_identifier": "kowsdelight:rice_roll_medley_block_stage1",
+    "display_name": "Feast",
+    "bedrock_options": {
+     "icon": "kowsdelight_rice_roll_medley_block_stage1",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:rice_roll_medley_block_stage2",
+    "bedrock_identifier": "kowsdelight:rice_roll_medley_block_stage2",
+    "display_name": "Feast",
+    "bedrock_options": {
+     "icon": "kowsdelight_rice_roll_medley_block_stage2",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:rice_roll_medley_block_stage3",
+    "bedrock_identifier": "kowsdelight:rice_roll_medley_block_stage3",
+    "display_name": "Feast",
+    "bedrock_options": {
+     "icon": "kowsdelight_rice_roll_medley_block_stage3",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:rice_roll_medley_block_stage4",
+    "bedrock_identifier": "kowsdelight:rice_roll_medley_block_stage4",
+    "display_name": "Feast",
+    "bedrock_options": {
+     "icon": "kowsdelight_rice_roll_medley_block_stage4",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:rice_roll_medley_block_stage5",
+    "bedrock_identifier": "kowsdelight:rice_roll_medley_block_stage5",
+    "display_name": "Feast",
+    "bedrock_options": {
+     "icon": "kowsdelight_rice_roll_medley_block_stage5",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:rice_roll_medley_block_stage6",
+    "bedrock_identifier": "kowsdelight:rice_roll_medley_block_stage6",
+    "display_name": "Feast",
+    "bedrock_options": {
+     "icon": "kowsdelight_rice_roll_medley_block_stage6",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:rice_roll_medley_block_stage7",
+    "bedrock_identifier": "kowsdelight:rice_roll_medley_block_stage7",
+    "display_name": "Feast",
+    "bedrock_options": {
+     "icon": "kowsdelight_rice_roll_medley_block_stage7",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:rice_roll_medley_block_leftovers",
+    "bedrock_identifier": "kowsdelight:rice_roll_medley_block_leftovers",
+    "display_name": "Feast",
+    "bedrock_options": {
+     "icon": "kowsdelight_rice_roll_medley_block_leftovers",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:apple_pie_slice1",
+    "bedrock_identifier": "kowsdelight:apple_pie_slice1",
+    "display_name": "Feast",
+    "bedrock_options": {
+     "icon": "kowsdelight_apple_pie_slice1",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:apple_pie_slice2",
+    "bedrock_identifier": "kowsdelight:apple_pie_slice2",
+    "display_name": "Feast",
+    "bedrock_options": {
+     "icon": "kowsdelight_apple_pie_slice2",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:apple_pie_slice3",
+    "bedrock_identifier": "kowsdelight:apple_pie_slice3",
+    "display_name": "Feast",
+    "bedrock_options": {
+     "icon": "kowsdelight_apple_pie_slice3",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:sweet_berry_cheesecake_slice1",
+    "bedrock_identifier": "kowsdelight:sweet_berry_cheesecake_slice1",
+    "display_name": "Feast",
+    "bedrock_options": {
+     "icon": "kowsdelight_sweet_berry_cheesecake_slice1",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:sweet_berry_cheesecake_slice2",
+    "bedrock_identifier": "kowsdelight:sweet_berry_cheesecake_slice2",
+    "display_name": "Feast",
+    "bedrock_options": {
+     "icon": "kowsdelight_sweet_berry_cheesecake_slice2",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:sweet_berry_cheesecake_slice3",
+    "bedrock_identifier": "kowsdelight:sweet_berry_cheesecake_slice3",
+    "display_name": "Feast",
+    "bedrock_options": {
+     "icon": "kowsdelight_sweet_berry_cheesecake_slice3",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:chocolate_pie_slice1",
+    "bedrock_identifier": "kowsdelight:chocolate_pie_slice1",
+    "display_name": "Feast",
+    "bedrock_options": {
+     "icon": "kowsdelight_chocolate_pie_slice1",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:chocolate_pie_slice2",
+    "bedrock_identifier": "kowsdelight:chocolate_pie_slice2",
+    "display_name": "Feast",
+    "bedrock_options": {
+     "icon": "kowsdelight_chocolate_pie_slice2",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:chocolate_pie_slice3",
+    "bedrock_identifier": "kowsdelight:chocolate_pie_slice3",
+    "display_name": "Feast",
+    "bedrock_options": {
+     "icon": "kowsdelight_chocolate_pie_slice3",
+     "creative_category": "none",
+     "allow_offhand": false
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:rice",
+    "bedrock_identifier": "kowsdelight:rice",
+    "display_name": "Rice",
+    "bedrock_options": {
+     "icon": "kowsdelight_rice",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:corn_seeds",
+    "bedrock_identifier": "kowsdelight:corn_seeds",
+    "display_name": "Corn Seeds",
+    "bedrock_options": {
+     "icon": "kowsdelight_corn_seeds",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:corn",
+    "bedrock_identifier": "kowsdelight:corn",
+    "display_name": "Corn",
+    "bedrock_options": {
+     "icon": "kowsdelight_corn",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 3,
+      "saturation": 2.4,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:tomato_seeds",
+    "bedrock_identifier": "kowsdelight:tomato_seeds",
+    "display_name": "Tomato Seeds",
+    "bedrock_options": {
+     "icon": "kowsdelight_tomato_seeds",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:tomato",
+    "bedrock_identifier": "kowsdelight:tomato",
+    "display_name": "Tomato",
+    "bedrock_options": {
+     "icon": "kowsdelight_tomato",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 2,
+      "saturation": 1.6,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:peas",
+    "bedrock_identifier": "kowsdelight:peas",
+    "display_name": "Peas",
+    "bedrock_options": {
+     "icon": "kowsdelight_peas",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 1,
+      "saturation": 0.6,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:cucumber_seeds",
+    "bedrock_identifier": "kowsdelight:cucumber_seeds",
+    "display_name": "Cucumber Seeds",
+    "bedrock_options": {
+     "icon": "kowsdelight_cucumber_seeds",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:cucumber",
+    "bedrock_identifier": "kowsdelight:cucumber",
+    "display_name": "Cucumber",
+    "bedrock_options": {
+     "icon": "kowsdelight_cucumber",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 2,
+      "saturation": 1.2,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:grape_seeds",
+    "bedrock_identifier": "kowsdelight:grape_seeds",
+    "display_name": "Grape Seeds",
+    "bedrock_options": {
+     "icon": "kowsdelight_grape_seeds",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:grapes",
+    "bedrock_identifier": "kowsdelight:grapes",
+    "display_name": "Grapes",
+    "bedrock_options": {
+     "icon": "kowsdelight_grapes",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 2,
+      "saturation": 1.2,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:pineapple_seeds",
+    "bedrock_identifier": "kowsdelight:pineapple_seeds",
+    "display_name": "Pineapple Seeds",
+    "bedrock_options": {
+     "icon": "kowsdelight_pineapple_seeds",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:pineapple",
+    "bedrock_identifier": "kowsdelight:pineapple",
+    "display_name": "Pineapple",
+    "bedrock_options": {
+     "icon": "kowsdelight_pineapple",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 4,
+      "saturation": 4.8,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:strawberry_seeds",
+    "bedrock_identifier": "kowsdelight:strawberry_seeds",
+    "display_name": "Strawberry Seeds",
+    "bedrock_options": {
+     "icon": "kowsdelight_strawberry_seeds",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:strawberry",
+    "bedrock_identifier": "kowsdelight:strawberry",
+    "display_name": "Strawberry",
+    "bedrock_options": {
+     "icon": "kowsdelight_strawberry",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 2,
+      "saturation": 1.2,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:blueberries",
+    "bedrock_identifier": "kowsdelight:blueberries",
+    "display_name": "Blueberries",
+    "bedrock_options": {
+     "icon": "kowsdelight_blueberries",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 2,
+      "saturation": 0.8,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:chili_seeds",
+    "bedrock_identifier": "kowsdelight:chili_seeds",
+    "display_name": "Chili Seeds",
+    "bedrock_options": {
+     "icon": "kowsdelight_chili_seeds",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:chili_pepper",
+    "bedrock_identifier": "kowsdelight:chili_pepper",
+    "display_name": "Chili Pepper",
+    "bedrock_options": {
+     "icon": "kowsdelight_chili_pepper",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:bell_pepper_seeds",
+    "bedrock_identifier": "kowsdelight:bell_pepper_seeds",
+    "display_name": "Bell Pepper Seeds",
+    "bedrock_options": {
+     "icon": "kowsdelight_bell_pepper_seeds",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:bell_pepper",
+    "bedrock_identifier": "kowsdelight:bell_pepper",
+    "display_name": "Bell Pepper",
+    "bedrock_options": {
+     "icon": "kowsdelight_bell_pepper",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 3,
+      "saturation": 2.4,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:coffee_beans",
+    "bedrock_identifier": "kowsdelight:coffee_beans",
+    "display_name": "Coffee Beans",
+    "bedrock_options": {
+     "icon": "kowsdelight_coffee_beans",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:tea_seeds",
+    "bedrock_identifier": "kowsdelight:tea_seeds",
+    "display_name": "Tea Seeds",
+    "bedrock_options": {
+     "icon": "kowsdelight_tea_seeds",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:tea_leaves",
+    "bedrock_identifier": "kowsdelight:tea_leaves",
+    "display_name": "Tea Leaves",
+    "bedrock_options": {
+     "icon": "kowsdelight_tea_leaves",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:lettuce_seeds",
+    "bedrock_identifier": "kowsdelight:lettuce_seeds",
+    "display_name": "Lettuce Seeds",
+    "bedrock_options": {
+     "icon": "kowsdelight_lettuce_seeds",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:lettuce",
+    "bedrock_identifier": "kowsdelight:lettuce",
+    "display_name": "Lettuce",
+    "bedrock_options": {
+     "icon": "kowsdelight_lettuce",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 2,
+      "saturation": 1.6,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:radish_seeds",
+    "bedrock_identifier": "kowsdelight:radish_seeds",
+    "display_name": "Radish Seeds",
+    "bedrock_options": {
+     "icon": "kowsdelight_radish_seeds",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:radish",
+    "bedrock_identifier": "kowsdelight:radish",
+    "display_name": "Radish",
+    "bedrock_options": {
+     "icon": "kowsdelight_radish",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 2,
+      "saturation": 1.2,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:onion",
+    "bedrock_identifier": "kowsdelight:onion",
+    "display_name": "Onion",
+    "bedrock_options": {
+     "icon": "kowsdelight_onion",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 2,
+      "saturation": 1.6,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:garlic",
+    "bedrock_identifier": "kowsdelight:garlic",
+    "display_name": "Garlic",
+    "bedrock_options": {
+     "icon": "kowsdelight_garlic",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 1,
+      "saturation": 0.6,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:broccoli_seeds",
+    "bedrock_identifier": "kowsdelight:broccoli_seeds",
+    "display_name": "Broccoli Seeds",
+    "bedrock_options": {
+     "icon": "kowsdelight_broccoli_seeds",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:broccoli",
+    "bedrock_identifier": "kowsdelight:broccoli",
+    "display_name": "Broccoli",
+    "bedrock_options": {
+     "icon": "kowsdelight_broccoli",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 3,
+      "saturation": 3,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:eggplant_seeds",
+    "bedrock_identifier": "kowsdelight:eggplant_seeds",
+    "display_name": "Eggplant Seeds",
+    "bedrock_options": {
+     "icon": "kowsdelight_eggplant_seeds",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:eggplant",
+    "bedrock_identifier": "kowsdelight:eggplant",
+    "display_name": "Eggplant",
+    "bedrock_options": {
+     "icon": "kowsdelight_eggplant",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 3,
+      "saturation": 2.4,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:cabbage_seeds",
+    "bedrock_identifier": "kowsdelight:cabbage_seeds",
+    "display_name": "Cabbage Seeds",
+    "bedrock_options": {
+     "icon": "kowsdelight_cabbage_seeds",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:cabbage",
+    "bedrock_identifier": "kowsdelight:cabbage",
+    "display_name": "Cabbage",
+    "bedrock_options": {
+     "icon": "kowsdelight_cabbage",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 2,
+      "saturation": 1.6,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:vegetable_soup",
+    "bedrock_identifier": "kowsdelight:vegetable_soup",
+    "display_name": "Vegetable Soup",
+    "bedrock_options": {
+     "icon": "kowsdelight_vegetable_soup",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 12,
+      "saturation": 19.2,
+      "can_always_eat": true
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:salt",
+    "bedrock_identifier": "kowsdelight:salt",
+    "display_name": "Salt",
+    "bedrock_options": {
+     "icon": "kowsdelight_salt",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:butter",
+    "bedrock_identifier": "kowsdelight:butter",
+    "display_name": "Butter",
+    "bedrock_options": {
+     "icon": "kowsdelight_butter",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:cheese",
+    "bedrock_identifier": "kowsdelight:cheese",
+    "display_name": "Cheese",
+    "bedrock_options": {
+     "icon": "kowsdelight_cheese",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 3,
+      "saturation": 3,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:flour",
+    "bedrock_identifier": "kowsdelight:flour",
+    "display_name": "Flour",
+    "bedrock_options": {
+     "icon": "kowsdelight_flour",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:tomato_soup",
+    "bedrock_identifier": "kowsdelight:tomato_soup",
+    "display_name": "Tomato Soup",
+    "bedrock_options": {
+     "icon": "kowsdelight_tomato_soup",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 10,
+      "saturation": 14,
+      "can_always_eat": true
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:pea_soup",
+    "bedrock_identifier": "kowsdelight:pea_soup",
+    "display_name": "Pea Soup",
+    "bedrock_options": {
+     "icon": "kowsdelight_pea_soup",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 10,
+      "saturation": 14,
+      "can_always_eat": true
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:corn_chowder",
+    "bedrock_identifier": "kowsdelight:corn_chowder",
+    "display_name": "Corn Chowder",
+    "bedrock_options": {
+     "icon": "kowsdelight_corn_chowder",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 12,
+      "saturation": 19.2,
+      "can_always_eat": true
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:broccoli_cheese_soup",
+    "bedrock_identifier": "kowsdelight:broccoli_cheese_soup",
+    "display_name": "Broccoli Cheese Soup",
+    "bedrock_options": {
+     "icon": "kowsdelight_broccoli_cheese_soup",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 12,
+      "saturation": 19.2,
+      "can_always_eat": true
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:pumpkin_soup",
+    "bedrock_identifier": "kowsdelight:pumpkin_soup",
+    "display_name": "Pumpkin Soup",
+    "bedrock_options": {
+     "icon": "kowsdelight_pumpkin_soup",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 12,
+      "saturation": 19.2,
+      "can_always_eat": true
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:beef_stew",
+    "bedrock_identifier": "kowsdelight:beef_stew",
+    "display_name": "Beef Stew",
+    "bedrock_options": {
+     "icon": "kowsdelight_beef_stew",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 12,
+      "saturation": 19.2,
+      "can_always_eat": true
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:chicken_soup",
+    "bedrock_identifier": "kowsdelight:chicken_soup",
+    "display_name": "Chicken Soup",
+    "bedrock_options": {
+     "icon": "kowsdelight_chicken_soup",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 14,
+      "saturation": 21,
+      "can_always_eat": true
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:fish_stew",
+    "bedrock_identifier": "kowsdelight:fish_stew",
+    "display_name": "Fish Stew",
+    "bedrock_options": {
+     "icon": "kowsdelight_fish_stew",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 12,
+      "saturation": 19.2,
+      "can_always_eat": true
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:chili_con_carne",
+    "bedrock_identifier": "kowsdelight:chili_con_carne",
+    "display_name": "Chili con Carne",
+    "bedrock_options": {
+     "icon": "kowsdelight_chili_con_carne",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 14,
+      "saturation": 22.4,
+      "can_always_eat": true
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:ratatouille",
+    "bedrock_identifier": "kowsdelight:ratatouille",
+    "display_name": "Ratatouille",
+    "bedrock_options": {
+     "icon": "kowsdelight_ratatouille",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 10,
+      "saturation": 12,
+      "can_always_eat": true
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:curry_rice",
+    "bedrock_identifier": "kowsdelight:curry_rice",
+    "display_name": "Curry with Rice",
+    "bedrock_options": {
+     "icon": "kowsdelight_curry_rice",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 14,
+      "saturation": 22.4,
+      "can_always_eat": true
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:fried_rice",
+    "bedrock_identifier": "kowsdelight:fried_rice",
+    "display_name": "Fried Rice",
+    "bedrock_options": {
+     "icon": "kowsdelight_fried_rice",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 14,
+      "saturation": 21,
+      "can_always_eat": true
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:mushroom_rice",
+    "bedrock_identifier": "kowsdelight:mushroom_rice",
+    "display_name": "Mushroom Rice",
+    "bedrock_options": {
+     "icon": "kowsdelight_mushroom_rice",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 14,
+      "saturation": 21,
+      "can_always_eat": true
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:stuffed_peppers",
+    "bedrock_identifier": "kowsdelight:stuffed_peppers",
+    "display_name": "Stuffed Peppers",
+    "bedrock_options": {
+     "icon": "kowsdelight_stuffed_peppers",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 14,
+      "saturation": 22.4,
+      "can_always_eat": true
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:mac_and_cheese",
+    "bedrock_identifier": "kowsdelight:mac_and_cheese",
+    "display_name": "Mac and Cheese",
+    "bedrock_options": {
+     "icon": "kowsdelight_mac_and_cheese",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 12,
+      "saturation": 19.2,
+      "can_always_eat": true
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:hot_cocoa",
+    "bedrock_identifier": "kowsdelight:hot_cocoa",
+    "display_name": "Hot Cocoa",
+    "bedrock_options": {
+     "icon": "kowsdelight_hot_cocoa",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     },
+     "minecraft:food": {
+      "nutrition": 4,
+      "saturation": 2.4,
+      "can_always_eat": true
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:apple_cider",
+    "bedrock_identifier": "kowsdelight:apple_cider",
+    "display_name": "Apple Cider",
+    "bedrock_options": {
+     "icon": "kowsdelight_apple_cider",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     },
+     "minecraft:food": {
+      "nutrition": 4,
+      "saturation": 2.4,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:coffee",
+    "bedrock_identifier": "kowsdelight:coffee",
+    "display_name": "Coffee",
+    "bedrock_options": {
+     "icon": "kowsdelight_coffee",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     },
+     "minecraft:food": {
+      "nutrition": 2,
+      "saturation": 0.8,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:tea",
+    "bedrock_identifier": "kowsdelight:tea",
+    "display_name": "Tea",
+    "bedrock_options": {
+     "icon": "kowsdelight_tea",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     },
+     "minecraft:food": {
+      "nutrition": 2,
+      "saturation": 0.8,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:grape_juice",
+    "bedrock_identifier": "kowsdelight:grape_juice",
+    "display_name": "Grape Juice",
+    "bedrock_options": {
+     "icon": "kowsdelight_grape_juice",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     },
+     "minecraft:food": {
+      "nutrition": 4,
+      "saturation": 3.2,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:strawberry_jam",
+    "bedrock_identifier": "kowsdelight:strawberry_jam",
+    "display_name": "Strawberry Jam",
+    "bedrock_options": {
+     "icon": "kowsdelight_strawberry_jam",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 4,
+      "saturation": 3.2,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:blueberry_jam",
+    "bedrock_identifier": "kowsdelight:blueberry_jam",
+    "display_name": "Blueberry Jam",
+    "bedrock_options": {
+     "icon": "kowsdelight_blueberry_jam",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 4,
+      "saturation": 3.2,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:grape_jam",
+    "bedrock_identifier": "kowsdelight:grape_jam",
+    "display_name": "Grape Jam",
+    "bedrock_options": {
+     "icon": "kowsdelight_grape_jam",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 4,
+      "saturation": 3.2,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:tomato_sauce",
+    "bedrock_identifier": "kowsdelight:tomato_sauce",
+    "display_name": "Tomato Sauce",
+    "bedrock_options": {
+     "icon": "kowsdelight_tomato_sauce",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 4,
+      "saturation": 3.2,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:pickles",
+    "bedrock_identifier": "kowsdelight:pickles",
+    "display_name": "Pickles",
+    "bedrock_options": {
+     "icon": "kowsdelight_pickles",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 3,
+      "saturation": 1.8,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:flint_knife",
+    "bedrock_identifier": "kowsdelight:flint_knife",
+    "display_name": "Flint Knife",
+    "bedrock_options": {
+     "icon": "kowsdelight_flint_knife",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 1
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:iron_knife",
+    "bedrock_identifier": "kowsdelight:iron_knife",
+    "display_name": "Iron Knife",
+    "bedrock_options": {
+     "icon": "kowsdelight_iron_knife",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 1
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:golden_knife",
+    "bedrock_identifier": "kowsdelight:golden_knife",
+    "display_name": "Golden Knife",
+    "bedrock_options": {
+     "icon": "kowsdelight_golden_knife",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 1
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:diamond_knife",
+    "bedrock_identifier": "kowsdelight:diamond_knife",
+    "display_name": "Diamond Knife",
+    "bedrock_options": {
+     "icon": "kowsdelight_diamond_knife",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 1
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:netherite_knife",
+    "bedrock_identifier": "kowsdelight:netherite_knife",
+    "display_name": "Netherite Knife",
+    "bedrock_options": {
+     "icon": "kowsdelight_netherite_knife",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 1
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:minced_beef",
+    "bedrock_identifier": "kowsdelight:minced_beef",
+    "display_name": "Minced Beef",
+    "bedrock_options": {
+     "icon": "kowsdelight_minced_beef",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 2,
+      "saturation": 1.2,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:beef_patty",
+    "bedrock_identifier": "kowsdelight:beef_patty",
+    "display_name": "Beef Patty",
+    "bedrock_options": {
+     "icon": "kowsdelight_beef_patty",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 4,
+      "saturation": 6.4,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:bacon",
+    "bedrock_identifier": "kowsdelight:bacon",
+    "display_name": "Raw Bacon",
+    "bedrock_options": {
+     "icon": "kowsdelight_bacon",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 2,
+      "saturation": 1.2,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:cooked_bacon",
+    "bedrock_identifier": "kowsdelight:cooked_bacon",
+    "display_name": "Cooked Bacon",
+    "bedrock_options": {
+     "icon": "kowsdelight_cooked_bacon",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 4,
+      "saturation": 6.4,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:chicken_cuts",
+    "bedrock_identifier": "kowsdelight:chicken_cuts",
+    "display_name": "Raw Chicken Cuts",
+    "bedrock_options": {
+     "icon": "kowsdelight_chicken_cuts",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 1,
+      "saturation": 0.6,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:cooked_chicken_cuts",
+    "bedrock_identifier": "kowsdelight:cooked_chicken_cuts",
+    "display_name": "Cooked Chicken Cuts",
+    "bedrock_options": {
+     "icon": "kowsdelight_cooked_chicken_cuts",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 3,
+      "saturation": 3.6,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:mutton_chops",
+    "bedrock_identifier": "kowsdelight:mutton_chops",
+    "display_name": "Raw Mutton Chops",
+    "bedrock_options": {
+     "icon": "kowsdelight_mutton_chops",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 1,
+      "saturation": 0.6,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:cooked_mutton_chops",
+    "bedrock_identifier": "kowsdelight:cooked_mutton_chops",
+    "display_name": "Cooked Mutton Chops",
+    "bedrock_options": {
+     "icon": "kowsdelight_cooked_mutton_chops",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 3,
+      "saturation": 4.8,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:cod_slice",
+    "bedrock_identifier": "kowsdelight:cod_slice",
+    "display_name": "Raw Cod Slice",
+    "bedrock_options": {
+     "icon": "kowsdelight_cod_slice",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 1,
+      "saturation": 0.2,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:cooked_cod_slice",
+    "bedrock_identifier": "kowsdelight:cooked_cod_slice",
+    "display_name": "Cooked Cod Slice",
+    "bedrock_options": {
+     "icon": "kowsdelight_cooked_cod_slice",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 3,
+      "saturation": 3,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:salmon_slice",
+    "bedrock_identifier": "kowsdelight:salmon_slice",
+    "display_name": "Raw Salmon Slice",
+    "bedrock_options": {
+     "icon": "kowsdelight_salmon_slice",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 1,
+      "saturation": 0.2,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:cooked_salmon_slice",
+    "bedrock_identifier": "kowsdelight:cooked_salmon_slice",
+    "display_name": "Cooked Salmon Slice",
+    "bedrock_options": {
+     "icon": "kowsdelight_cooked_salmon_slice",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 3,
+      "saturation": 4.8,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:cabbage_leaf",
+    "bedrock_identifier": "kowsdelight:cabbage_leaf",
+    "display_name": "Cabbage Leaf",
+    "bedrock_options": {
+     "icon": "kowsdelight_cabbage_leaf",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 1,
+      "saturation": 0.8,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:pumpkin_slice",
+    "bedrock_identifier": "kowsdelight:pumpkin_slice",
+    "display_name": "Pumpkin Slice",
+    "bedrock_options": {
+     "icon": "kowsdelight_pumpkin_slice",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 3,
+      "saturation": 1.8,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:cake_slice",
+    "bedrock_identifier": "kowsdelight:cake_slice",
+    "display_name": "Slice of Cake",
+    "bedrock_options": {
+     "icon": "kowsdelight_cake_slice",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 2,
+      "saturation": 0.4,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:wheat_dough",
+    "bedrock_identifier": "kowsdelight:wheat_dough",
+    "display_name": "Wheat Dough",
+    "bedrock_options": {
+     "icon": "kowsdelight_wheat_dough",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:raw_pasta",
+    "bedrock_identifier": "kowsdelight:raw_pasta",
+    "display_name": "Raw Pasta",
+    "bedrock_options": {
+     "icon": "kowsdelight_raw_pasta",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:fried_egg",
+    "bedrock_identifier": "kowsdelight:fried_egg",
+    "display_name": "Fried Egg",
+    "bedrock_options": {
+     "icon": "kowsdelight_fried_egg",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 4,
+      "saturation": 3.2,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:egg_sandwich",
+    "bedrock_identifier": "kowsdelight:egg_sandwich",
+    "display_name": "Egg Sandwich",
+    "bedrock_options": {
+     "icon": "kowsdelight_egg_sandwich",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 8,
+      "saturation": 12.8,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:hamburger",
+    "bedrock_identifier": "kowsdelight:hamburger",
+    "display_name": "Hamburger",
+    "bedrock_options": {
+     "icon": "kowsdelight_hamburger",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 11,
+      "saturation": 17.6,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:cheeseburger",
+    "bedrock_identifier": "kowsdelight:cheeseburger",
+    "display_name": "Cheeseburger",
+    "bedrock_options": {
+     "icon": "kowsdelight_cheeseburger",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 12,
+      "saturation": 19.2,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:chicken_sandwich",
+    "bedrock_identifier": "kowsdelight:chicken_sandwich",
+    "display_name": "Chicken Sandwich",
+    "bedrock_options": {
+     "icon": "kowsdelight_chicken_sandwich",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 10,
+      "saturation": 16,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:blt",
+    "bedrock_identifier": "kowsdelight:blt",
+    "display_name": "BLT",
+    "bedrock_options": {
+     "icon": "kowsdelight_blt",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 10,
+      "saturation": 16,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:mutton_wrap",
+    "bedrock_identifier": "kowsdelight:mutton_wrap",
+    "display_name": "Mutton Wrap",
+    "bedrock_options": {
+     "icon": "kowsdelight_mutton_wrap",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 10,
+      "saturation": 16,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:burrito",
+    "bedrock_identifier": "kowsdelight:burrito",
+    "display_name": "Burrito",
+    "bedrock_options": {
+     "icon": "kowsdelight_burrito",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 12,
+      "saturation": 19.2,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:taco",
+    "bedrock_identifier": "kowsdelight:taco",
+    "display_name": "Taco",
+    "bedrock_options": {
+     "icon": "kowsdelight_taco",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 8,
+      "saturation": 11.2,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:corn_on_the_cob",
+    "bedrock_identifier": "kowsdelight:corn_on_the_cob",
+    "display_name": "Corn on the Cob",
+    "bedrock_options": {
+     "icon": "kowsdelight_corn_on_the_cob",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 5,
+      "saturation": 6,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:pineapple_slice",
+    "bedrock_identifier": "kowsdelight:pineapple_slice",
+    "display_name": "Pineapple Slice",
+    "bedrock_options": {
+     "icon": "kowsdelight_pineapple_slice",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 2,
+      "saturation": 1.2,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:cornmeal",
+    "bedrock_identifier": "kowsdelight:cornmeal",
+    "display_name": "Cornmeal",
+    "bedrock_options": {
+     "icon": "kowsdelight_cornmeal",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:cornbread",
+    "bedrock_identifier": "kowsdelight:cornbread",
+    "display_name": "Cornbread",
+    "bedrock_options": {
+     "icon": "kowsdelight_cornbread",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 5,
+      "saturation": 6,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:blueberry_muffin",
+    "bedrock_identifier": "kowsdelight:blueberry_muffin",
+    "display_name": "Blueberry Muffin",
+    "bedrock_options": {
+     "icon": "kowsdelight_blueberry_muffin",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 5,
+      "saturation": 4,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:strawberry_shortcake",
+    "bedrock_identifier": "kowsdelight:strawberry_shortcake",
+    "display_name": "Strawberry Shortcake",
+    "bedrock_options": {
+     "icon": "kowsdelight_strawberry_shortcake",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 6,
+      "saturation": 7.2,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:honey_cookie",
+    "bedrock_identifier": "kowsdelight:honey_cookie",
+    "display_name": "Honey Cookie",
+    "bedrock_options": {
+     "icon": "kowsdelight_honey_cookie",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 2,
+      "saturation": 0.4,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:sweet_berry_cookie",
+    "bedrock_identifier": "kowsdelight:sweet_berry_cookie",
+    "display_name": "Sweet Berry Cookie",
+    "bedrock_options": {
+     "icon": "kowsdelight_sweet_berry_cookie",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 2,
+      "saturation": 0.4,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:mixed_salad",
+    "bedrock_identifier": "kowsdelight:mixed_salad",
+    "display_name": "Mixed Salad",
+    "bedrock_options": {
+     "icon": "kowsdelight_mixed_salad",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 6,
+      "saturation": 7.2,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:fruit_salad",
+    "bedrock_identifier": "kowsdelight:fruit_salad",
+    "display_name": "Fruit Salad",
+    "bedrock_options": {
+     "icon": "kowsdelight_fruit_salad",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 6,
+      "saturation": 7.2,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:coleslaw",
+    "bedrock_identifier": "kowsdelight:coleslaw",
+    "display_name": "Coleslaw",
+    "bedrock_options": {
+     "icon": "kowsdelight_coleslaw",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 5,
+      "saturation": 5,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:steak_and_potatoes",
+    "bedrock_identifier": "kowsdelight:steak_and_potatoes",
+    "display_name": "Steak and Potatoes",
+    "bedrock_options": {
+     "icon": "kowsdelight_steak_and_potatoes",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 12,
+      "saturation": 19.2,
+      "can_always_eat": true
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:bacon_and_eggs",
+    "bedrock_identifier": "kowsdelight:bacon_and_eggs",
+    "display_name": "Bacon and Eggs",
+    "bedrock_options": {
+     "icon": "kowsdelight_bacon_and_eggs",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 10,
+      "saturation": 12,
+      "can_always_eat": true
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:grilled_salmon",
+    "bedrock_identifier": "kowsdelight:grilled_salmon",
+    "display_name": "Grilled Salmon",
+    "bedrock_options": {
+     "icon": "kowsdelight_grilled_salmon",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 14,
+      "saturation": 22.4,
+      "can_always_eat": true
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:pasta_with_meatballs",
+    "bedrock_identifier": "kowsdelight:pasta_with_meatballs",
+    "display_name": "Pasta with Meatballs",
+    "bedrock_options": {
+     "icon": "kowsdelight_pasta_with_meatballs",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 12,
+      "saturation": 19.2,
+      "can_always_eat": true
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:pasta_with_mutton_chop",
+    "bedrock_identifier": "kowsdelight:pasta_with_mutton_chop",
+    "display_name": "Pasta with Mutton Chop",
+    "bedrock_options": {
+     "icon": "kowsdelight_pasta_with_mutton_chop",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 12,
+      "saturation": 19.2,
+      "can_always_eat": true
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:vegetable_noodles",
+    "bedrock_identifier": "kowsdelight:vegetable_noodles",
+    "display_name": "Vegetable Noodles",
+    "bedrock_options": {
+     "icon": "kowsdelight_vegetable_noodles",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 12,
+      "saturation": 19.2,
+      "can_always_eat": true
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:squid_ink_pasta",
+    "bedrock_identifier": "kowsdelight:squid_ink_pasta",
+    "display_name": "Squid Ink Pasta",
+    "bedrock_options": {
+     "icon": "kowsdelight_squid_ink_pasta",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 12,
+      "saturation": 19.2,
+      "can_always_eat": true
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:popcorn",
+    "bedrock_identifier": "kowsdelight:popcorn",
+    "display_name": "Popcorn",
+    "bedrock_options": {
+     "icon": "kowsdelight_popcorn",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 4,
+      "saturation": 3.2,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:dumplings",
+    "bedrock_identifier": "kowsdelight:dumplings",
+    "display_name": "Dumplings",
+    "bedrock_options": {
+     "icon": "kowsdelight_dumplings",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 8,
+      "saturation": 12.8,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:cabbage_rolls",
+    "bedrock_identifier": "kowsdelight:cabbage_rolls",
+    "display_name": "Cabbage Rolls",
+    "bedrock_options": {
+     "icon": "kowsdelight_cabbage_rolls",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 5,
+      "saturation": 5,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:roast_chicken",
+    "bedrock_identifier": "kowsdelight:roast_chicken",
+    "display_name": "Plate of Roast Chicken",
+    "bedrock_options": {
+     "icon": "kowsdelight_roast_chicken",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 14,
+      "saturation": 21,
+      "can_always_eat": true
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:honey_glazed_ham",
+    "bedrock_identifier": "kowsdelight:honey_glazed_ham",
+    "display_name": "Plate of Honey Glazed Ham",
+    "bedrock_options": {
+     "icon": "kowsdelight_honey_glazed_ham",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 14,
+      "saturation": 21,
+      "can_always_eat": true
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:stuffed_pumpkin",
+    "bedrock_identifier": "kowsdelight:stuffed_pumpkin",
+    "display_name": "Bowl of Stuffed Pumpkin",
+    "bedrock_options": {
+     "icon": "kowsdelight_stuffed_pumpkin",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 14,
+      "saturation": 21,
+      "can_always_eat": true
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:shepherds_pie",
+    "bedrock_identifier": "kowsdelight:shepherds_pie",
+    "display_name": "Plate of Shepherd's Pie",
+    "bedrock_options": {
+     "icon": "kowsdelight_shepherds_pie",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 14,
+      "saturation": 21,
+      "can_always_eat": true
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:pizza_slice",
+    "bedrock_identifier": "kowsdelight:pizza_slice",
+    "display_name": "Pizza Slice",
+    "bedrock_options": {
+     "icon": "kowsdelight_pizza_slice",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 5,
+      "saturation": 6,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:straw",
+    "bedrock_identifier": "kowsdelight:straw",
+    "display_name": "Straw",
+    "bedrock_options": {
+     "icon": "kowsdelight_straw",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:canvas",
+    "bedrock_identifier": "kowsdelight:canvas",
+    "display_name": "Canvas",
+    "bedrock_options": {
+     "icon": "kowsdelight_canvas",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:rope",
+    "bedrock_identifier": "kowsdelight:rope",
+    "display_name": "Rope",
+    "bedrock_options": {
+     "icon": "kowsdelight_rope",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:wild_cabbages",
+    "bedrock_identifier": "kowsdelight:wild_cabbages",
+    "display_name": "Wild Cabbage",
+    "bedrock_options": {
+     "icon": "kowsdelight_wild_cabbages",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:wild_onions",
+    "bedrock_identifier": "kowsdelight:wild_onions",
+    "display_name": "Wild Onion",
+    "bedrock_options": {
+     "icon": "kowsdelight_wild_onions",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:wild_tomatoes",
+    "bedrock_identifier": "kowsdelight:wild_tomatoes",
+    "display_name": "Tomato Shrub",
+    "bedrock_options": {
+     "icon": "kowsdelight_wild_tomatoes",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:wild_carrots",
+    "bedrock_identifier": "kowsdelight:wild_carrots",
+    "display_name": "Wild Carrot",
+    "bedrock_options": {
+     "icon": "kowsdelight_wild_carrots",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:wild_potatoes",
+    "bedrock_identifier": "kowsdelight:wild_potatoes",
+    "display_name": "Wild Potato",
+    "bedrock_options": {
+     "icon": "kowsdelight_wild_potatoes",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:wild_beetroots",
+    "bedrock_identifier": "kowsdelight:wild_beetroots",
+    "display_name": "Sea Beet",
+    "bedrock_options": {
+     "icon": "kowsdelight_wild_beetroots",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:sandy_shrub",
+    "bedrock_identifier": "kowsdelight:sandy_shrub",
+    "display_name": "Sandy Shrub",
+    "bedrock_options": {
+     "icon": "kowsdelight_sandy_shrub",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:brown_mushroom_colony",
+    "bedrock_identifier": "kowsdelight:brown_mushroom_colony",
+    "display_name": "Brown Mushroom Colony",
+    "bedrock_options": {
+     "icon": "kowsdelight_brown_mushroom_colony",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:red_mushroom_colony",
+    "bedrock_identifier": "kowsdelight:red_mushroom_colony",
+    "display_name": "Red Mushroom Colony",
+    "bedrock_options": {
+     "icon": "kowsdelight_red_mushroom_colony",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:rice_panicle",
+    "bedrock_identifier": "kowsdelight:rice_panicle",
+    "display_name": "Rice Panicle",
+    "bedrock_options": {
+     "icon": "kowsdelight_rice_panicle",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:ham",
+    "bedrock_identifier": "kowsdelight:ham",
+    "display_name": "Ham",
+    "bedrock_options": {
+     "icon": "kowsdelight_ham",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 5,
+      "saturation": 3,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:smoked_ham",
+    "bedrock_identifier": "kowsdelight:smoked_ham",
+    "display_name": "Smoked Ham",
+    "bedrock_options": {
+     "icon": "kowsdelight_smoked_ham",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 10,
+      "saturation": 16,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:tree_bark",
+    "bedrock_identifier": "kowsdelight:tree_bark",
+    "display_name": "Tree Bark",
+    "bedrock_options": {
+     "icon": "kowsdelight_tree_bark",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:milk_bottle",
+    "bedrock_identifier": "kowsdelight:milk_bottle",
+    "display_name": "Milk Bottle",
+    "bedrock_options": {
+     "icon": "kowsdelight_milk_bottle",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     },
+     "minecraft:food": {
+      "nutrition": 0,
+      "saturation": 0,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:melon_juice",
+    "bedrock_identifier": "kowsdelight:melon_juice",
+    "display_name": "Melon Juice",
+    "bedrock_options": {
+     "icon": "kowsdelight_melon_juice",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     },
+     "minecraft:food": {
+      "nutrition": 0,
+      "saturation": 0,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:pie_crust",
+    "bedrock_identifier": "kowsdelight:pie_crust",
+    "display_name": "Pie Crust",
+    "bedrock_options": {
+     "icon": "kowsdelight_pie_crust",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 2,
+      "saturation": 0.8,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:apple_pie_slice",
+    "bedrock_identifier": "kowsdelight:apple_pie_slice",
+    "display_name": "Slice of Apple Pie",
+    "bedrock_options": {
+     "icon": "kowsdelight_apple_pie_slice",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 3,
+      "saturation": 1.8,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:sweet_berry_cheesecake_slice",
+    "bedrock_identifier": "kowsdelight:sweet_berry_cheesecake_slice",
+    "display_name": "Slice of Sweet Berry Cheesecake",
+    "bedrock_options": {
+     "icon": "kowsdelight_sweet_berry_cheesecake_slice",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 3,
+      "saturation": 1.8,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:chocolate_pie_slice",
+    "bedrock_identifier": "kowsdelight:chocolate_pie_slice",
+    "display_name": "Slice of Chocolate Pie",
+    "bedrock_options": {
+     "icon": "kowsdelight_chocolate_pie_slice",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 3,
+      "saturation": 1.8,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:pumpkin_pie_slice",
+    "bedrock_identifier": "kowsdelight:pumpkin_pie_slice",
+    "display_name": "Slice of Pumpkin Pie",
+    "bedrock_options": {
+     "icon": "kowsdelight_pumpkin_pie_slice",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 3,
+      "saturation": 1.8,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:melon_popsicle",
+    "bedrock_identifier": "kowsdelight:melon_popsicle",
+    "display_name": "Melon Popsicle",
+    "bedrock_options": {
+     "icon": "kowsdelight_melon_popsicle",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 3,
+      "saturation": 1.2,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:glow_berry_custard",
+    "bedrock_identifier": "kowsdelight:glow_berry_custard",
+    "display_name": "Glow Berry Custard",
+    "bedrock_options": {
+     "icon": "kowsdelight_glow_berry_custard",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 7,
+      "saturation": 8.4,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:nether_salad",
+    "bedrock_identifier": "kowsdelight:nether_salad",
+    "display_name": "Nether Salad",
+    "bedrock_options": {
+     "icon": "kowsdelight_nether_salad",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 5,
+      "saturation": 4,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:barbecue_stick",
+    "bedrock_identifier": "kowsdelight:barbecue_stick",
+    "display_name": "Barbecue on a Stick",
+    "bedrock_options": {
+     "icon": "kowsdelight_barbecue_stick",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 8,
+      "saturation": 14.4,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:bacon_sandwich",
+    "bedrock_identifier": "kowsdelight:bacon_sandwich",
+    "display_name": "Bacon Sandwich",
+    "bedrock_options": {
+     "icon": "kowsdelight_bacon_sandwich",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 10,
+      "saturation": 16,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:stuffed_potato",
+    "bedrock_identifier": "kowsdelight:stuffed_potato",
+    "display_name": "Stuffed Potato",
+    "bedrock_options": {
+     "icon": "kowsdelight_stuffed_potato",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 10,
+      "saturation": 14,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:salmon_roll",
+    "bedrock_identifier": "kowsdelight:salmon_roll",
+    "display_name": "Salmon Roll",
+    "bedrock_options": {
+     "icon": "kowsdelight_salmon_roll",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 7,
+      "saturation": 8.4,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:cod_roll",
+    "bedrock_identifier": "kowsdelight:cod_roll",
+    "display_name": "Cod Roll",
+    "bedrock_options": {
+     "icon": "kowsdelight_cod_roll",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 7,
+      "saturation": 8.4,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:kelp_roll",
+    "bedrock_identifier": "kowsdelight:kelp_roll",
+    "display_name": "Kelp Roll",
+    "bedrock_options": {
+     "icon": "kowsdelight_kelp_roll",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 12,
+      "saturation": 12,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:kelp_roll_slice",
+    "bedrock_identifier": "kowsdelight:kelp_roll_slice",
+    "display_name": "Kelp Roll Slice",
+    "bedrock_options": {
+     "icon": "kowsdelight_kelp_roll_slice",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 6,
+      "saturation": 6,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:cooked_rice",
+    "bedrock_identifier": "kowsdelight:cooked_rice",
+    "display_name": "Cooked Rice",
+    "bedrock_options": {
+     "icon": "kowsdelight_cooked_rice",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 6,
+      "saturation": 4.8,
+      "can_always_eat": true
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:bone_broth",
+    "bedrock_identifier": "kowsdelight:bone_broth",
+    "display_name": "Bone Broth",
+    "bedrock_options": {
+     "icon": "kowsdelight_bone_broth",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "drink"
+     },
+     "minecraft:food": {
+      "nutrition": 8,
+      "saturation": 11.2,
+      "can_always_eat": true
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:onion_soup",
+    "bedrock_identifier": "kowsdelight:onion_soup",
+    "display_name": "Onion Soup",
+    "bedrock_options": {
+     "icon": "kowsdelight_onion_soup",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 12,
+      "saturation": 19.2,
+      "can_always_eat": true
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:baked_cod_stew",
+    "bedrock_identifier": "kowsdelight:baked_cod_stew",
+    "display_name": "Baked Cod Stew",
+    "bedrock_options": {
+     "icon": "kowsdelight_baked_cod_stew",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 14,
+      "saturation": 21,
+      "can_always_eat": true
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:noodle_soup",
+    "bedrock_identifier": "kowsdelight:noodle_soup",
+    "display_name": "Noodle Soup",
+    "bedrock_options": {
+     "icon": "kowsdelight_noodle_soup",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 14,
+      "saturation": 21,
+      "can_always_eat": true
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:roasted_mutton_chops",
+    "bedrock_identifier": "kowsdelight:roasted_mutton_chops",
+    "display_name": "Roasted Mutton Chops",
+    "bedrock_options": {
+     "icon": "kowsdelight_roasted_mutton_chops",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 14,
+      "saturation": 21,
+      "can_always_eat": true
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:gleaming_salad",
+    "bedrock_identifier": "kowsdelight:gleaming_salad",
+    "display_name": "Bowl of Gleaming Salad",
+    "bedrock_options": {
+     "icon": "kowsdelight_gleaming_salad",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 14,
+      "saturation": 21,
+      "can_always_eat": true
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:dog_food",
+    "bedrock_identifier": "kowsdelight:dog_food",
+    "display_name": "Dog Food",
+    "bedrock_options": {
+     "icon": "kowsdelight_dog_food",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16,
+     "minecraft:consumable": {
+      "consume_seconds": 1.6,
+      "animation": "eat"
+     },
+     "minecraft:food": {
+      "nutrition": 4,
+      "saturation": 1.6,
+      "can_always_eat": false
+     }
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:horse_feed",
+    "bedrock_identifier": "kowsdelight:horse_feed",
+    "display_name": "Horse Feed",
+    "bedrock_options": {
+     "icon": "kowsdelight_horse_feed",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:rotten_tomato",
+    "bedrock_identifier": "kowsdelight:rotten_tomato",
+    "display_name": "Rotten Tomato",
+    "bedrock_options": {
+     "icon": "kowsdelight_rotten_tomato",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 16
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:canvas_rug",
+    "bedrock_identifier": "kowsdelight:canvas_rug",
+    "display_name": "Canvas Rug",
+    "bedrock_options": {
+     "icon": "kowsdelight_canvas_rug",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:safety_net",
+    "bedrock_identifier": "kowsdelight:safety_net",
+    "display_name": "Safety Net",
+    "bedrock_options": {
+     "icon": "kowsdelight_safety_net",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:half_tatami_mat",
+    "bedrock_identifier": "kowsdelight:half_tatami_mat",
+    "display_name": "Half Tatami Mat",
+    "bedrock_options": {
+     "icon": "kowsdelight_half_tatami_mat",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:full_tatami_mat",
+    "bedrock_identifier": "kowsdelight:full_tatami_mat",
+    "display_name": "Full Tatami Mat",
+    "bedrock_options": {
+     "icon": "kowsdelight_full_tatami_mat",
+     "creative_category": "none",
+     "allow_offhand": true
+    },
+    "components": {
+     "minecraft:max_stack_size": 64
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:cutting_board_oak",
+    "bedrock_identifier": "kowsdelight:cutting_board_oak",
+    "display_name": "cutting_board_oak",
+    "bedrock_options": {
+     "icon": "kowsdelight_cutting_board_oak",
+     "creative_category": "none",
+     "allow_offhand": true
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:cutting_board_spruce",
+    "bedrock_identifier": "kowsdelight:cutting_board_spruce",
+    "display_name": "cutting_board_spruce",
+    "bedrock_options": {
+     "icon": "kowsdelight_cutting_board_spruce",
+     "creative_category": "none",
+     "allow_offhand": true
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:cutting_board_birch",
+    "bedrock_identifier": "kowsdelight:cutting_board_birch",
+    "display_name": "cutting_board_birch",
+    "bedrock_options": {
+     "icon": "kowsdelight_cutting_board_birch",
+     "creative_category": "none",
+     "allow_offhand": true
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:cutting_board_jungle",
+    "bedrock_identifier": "kowsdelight:cutting_board_jungle",
+    "display_name": "cutting_board_jungle",
+    "bedrock_options": {
+     "icon": "kowsdelight_cutting_board_jungle",
+     "creative_category": "none",
+     "allow_offhand": true
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:cutting_board_acacia",
+    "bedrock_identifier": "kowsdelight:cutting_board_acacia",
+    "display_name": "cutting_board_acacia",
+    "bedrock_options": {
+     "icon": "kowsdelight_cutting_board_acacia",
+     "creative_category": "none",
+     "allow_offhand": true
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:cutting_board_dark_oak",
+    "bedrock_identifier": "kowsdelight:cutting_board_dark_oak",
+    "display_name": "cutting_board_dark_oak",
+    "bedrock_options": {
+     "icon": "kowsdelight_cutting_board_dark_oak",
+     "creative_category": "none",
+     "allow_offhand": true
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:cutting_board_mangrove",
+    "bedrock_identifier": "kowsdelight:cutting_board_mangrove",
+    "display_name": "cutting_board_mangrove",
+    "bedrock_options": {
+     "icon": "kowsdelight_cutting_board_mangrove",
+     "creative_category": "none",
+     "allow_offhand": true
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:cutting_board_cherry",
+    "bedrock_identifier": "kowsdelight:cutting_board_cherry",
+    "display_name": "cutting_board_cherry",
+    "bedrock_options": {
+     "icon": "kowsdelight_cutting_board_cherry",
+     "creative_category": "none",
+     "allow_offhand": true
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:cutting_board_pale_oak",
+    "bedrock_identifier": "kowsdelight:cutting_board_pale_oak",
+    "display_name": "cutting_board_pale_oak",
+    "bedrock_options": {
+     "icon": "kowsdelight_cutting_board_pale_oak",
+     "creative_category": "none",
+     "allow_offhand": true
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:cutting_board_bamboo",
+    "bedrock_identifier": "kowsdelight:cutting_board_bamboo",
+    "display_name": "cutting_board_bamboo",
+    "bedrock_options": {
+     "icon": "kowsdelight_cutting_board_bamboo",
+     "creative_category": "none",
+     "allow_offhand": true
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:cutting_board_crimson",
+    "bedrock_identifier": "kowsdelight:cutting_board_crimson",
+    "display_name": "cutting_board_crimson",
+    "bedrock_options": {
+     "icon": "kowsdelight_cutting_board_crimson",
+     "creative_category": "none",
+     "allow_offhand": true
+    }
+   },
+   {
+    "type": "definition",
+    "model": "kowsdelight:cutting_board_warped",
+    "bedrock_identifier": "kowsdelight:cutting_board_warped",
+    "display_name": "cutting_board_warped",
+    "bedrock_options": {
+     "icon": "kowsdelight_cutting_board_warped",
+     "creative_category": "none",
+     "allow_offhand": true
+    }
+   }
+  ]
+ }
+}

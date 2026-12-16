@@ -1,0 +1,19 @@
+name: KowsDelight
+version: "${version}"
+main: gg.kow.delight.KowsDelight
+api-version: '1.21.11'
+description: "Kow's Delight: a Farmer's Delight port for Paper, for Java and Bedrock alike. Farmer's Delight is by vectorwing (MIT); not affiliated with or endorsed by its author."
+softdepend: [floodgate]
+loadbefore: [Geyser-Spigot]
+website: https://github.com/ZenBaka/kows-delight
+commands:
+  recipes:
+    description: The kitchen's recipe book
+  kowsdelight:
+    description: Kow's Delight's admin command
+    usage: /kowsdelight items | give <player> <item> [wood] [count] | setup
+    permission: kowsdelight.admin
+permissions:
+  kowsdelight.admin:
+    description: Take and give Kow's Delight's items
+    default: op

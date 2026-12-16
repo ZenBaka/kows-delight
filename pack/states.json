@@ -1,0 +1,14 @@
+{
+  "organic_compost": "instrument=basedrum,note=2,powered=true",
+  "rich_soil": "instrument=basedrum,note=3,powered=true",
+  "straw_bale": "instrument=basedrum,note=4,powered=true",
+  "carrot_crate": "instrument=basedrum,note=5,powered=true",
+  "potato_crate": "instrument=basedrum,note=6,powered=true",
+  "beetroot_crate": "instrument=basedrum,note=7,powered=true",
+  "cabbage_crate": "instrument=basedrum,note=8,powered=true",
+  "tomato_crate": "instrument=basedrum,note=9,powered=true",
+  "onion_crate": "instrument=basedrum,note=10,powered=true",
+  "rice_bag": "instrument=basedrum,note=11,powered=true",
+  "rice_bale": "instrument=basedrum,note=12,powered=true",
+  "tatami": "instrument=basedrum,note=13,powered=true"
+}

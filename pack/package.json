@@ -1,0 +1,11 @@
+{
+  "name": "kows-delight-pack",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bun build.ts --out ../src/main/resources/release"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "1.0.13"
+  }
+}

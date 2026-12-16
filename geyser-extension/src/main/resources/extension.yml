@@ -1,0 +1,6 @@
+id: kowsdelight
+name: KowsDelightBedrock
+main: gg.kow.delight.bedrock.KowsDelightBedrock
+api: 2.11.0
+version: "${version}"
+authors: [ZenBaka]
